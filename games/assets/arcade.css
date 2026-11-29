@@ -29,9 +29,40 @@
   border: 0; outline: 0; background: transparent;
   font: inherit; font-size: 14px; color: var(--g-ink);
 }
+.games-size-box {
+  display: flex; align-items: center; gap: 6px;
+  flex: 0 0 auto; height: 36px; padding: 0 12px;
+  border: 1px solid var(--g-line); border-radius: 999px;
+  background: #fff; color: var(--g-sub);
+}
+.games-size-box select {
+  border: 0; outline: 0; background: transparent;
+  font: inherit; font-size: 14px; color: var(--g-ink);
+  cursor: pointer; padding: 0;
+}
 .games-total {
   font-size: 14px; line-height: 36px; white-space: nowrap;
   color: #7b8598;
+}
+
+/* 类型标签栏 */
+.games-cats {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 0 0 20px;
+}
+.games-cat {
+  height: 32px; padding: 0 14px;
+  border: 1px solid var(--g-line); border-radius: 999px;
+  background: #fff; color: var(--g-ink);
+  font: inherit; font-size: 13px; line-height: 30px;
+  cursor: pointer; transition: all .18s ease;
+}
+.games-cat:hover {
+  border-color: var(--g-accent); color: var(--g-accent);
+}
+.games-cat.is-active {
+  background: var(--g-accent); border-color: var(--g-accent);
+  color: #fff; font-weight: 600;
 }
 
 /* 卡片 */
@@ -146,5 +177,8 @@
   .games-toolbar { flex-wrap: wrap; gap: 8px; }
   .games-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .games-placeholder { font-size: 14px; }
-  .games-search-box { flex: 1 1 100%; max-width: 100%; }
+  .games-search-box { flex: 1 1 calc(100% - 130px); max-width: none; }
+  .games-size-box { flex: 0 0 120px; padding: 0 8px; }
+  .games-cats { gap: 6px; }
+  .games-cat { height: 30px; line-height: 28px; padding: 0 11px; font-size: 12px; }
 }

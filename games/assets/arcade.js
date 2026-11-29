@@ -19,23 +19,75 @@
   var progressFill = document.getElementById('games-progress-fill');
   var progressNum = document.getElementById('games-progress-num');
   var nameEl = document.getElementById('games-player-name');
+  var sizeSel = document.getElementById('games-size');
+  var catBar = document.getElementById('games-cats');
+  var i18nBefore = page.getAttribute('data-i18n-before');
+  var i18nAfter = page.getAttribute('data-i18n-after');
+  var i18nEmpty = page.getAttribute('data-i18n-empty') || '没有匹配的游戏';
+  // NexT 的 __() 对空字符串翻译会返回 key（如 games.total_before），这里兜底
+  if (i18nBefore === null || i18nBefore.indexOf('games.') === 0) i18nBefore = '';
+  if (i18nAfter === null || i18nAfter.indexOf('games.') === 0) i18nAfter = ' 款';
 
   function setTotal(n) {
-    if (total) total.textContent = '共 ' + n + ' 款';
+    if (total) total.textContent = i18nBefore + (n || 0) + i18nAfter;
   }
+  if (empty) empty.textContent = i18nEmpty;
   setTotal(cards.length);
 
-  // 搜索
-  search.addEventListener('input', function () {
+  // 多元化筛选：游戏名 / 类型 / 拼音 / 首字母 / 英文别名 / 文件大小
+  var activeCat = 'all';
+  var sizeRange = 'all';
+
+  function cardMatches(card, q) {
+    // 类型标签（点击选中）
+    if (activeCat !== 'all' && card.getAttribute('data-category') !== activeCat) return false;
+    // 文件大小（按主 SWF + extra 的字节数）
+    if (sizeRange !== 'all') {
+      var bytes = parseInt(card.getAttribute('data-bytes') || '0', 10);
+      var mb = bytes / 1048576;
+      if (sizeRange === 'small' && mb >= 1) return false;
+      if (sizeRange === 'medium' && (mb < 1 || mb > 10)) return false;
+      if (sizeRange === 'large' && mb <= 10) return false;
+    }
+    // 关键词：名称 / 拼音 / 首字母 / 英文名 / 类别
+    if (!q) return true;
+    var fields = [
+      card.getAttribute('data-title'),
+      card.getAttribute('data-pinyin'),
+      card.getAttribute('data-initials'),
+      card.getAttribute('data-alias'),
+      card.getAttribute('data-category')
+    ];
+    return fields.some(function (v) {
+      return (v || '').toLowerCase().indexOf(q) !== -1;
+    });
+  }
+
+  function applyFilter() {
     var q = search.value.trim().toLowerCase();
     var shown = 0;
     cards.forEach(function (card) {
-      var hit = (card.getAttribute('data-title') || '').toLowerCase().indexOf(q) !== -1;
+      var hit = cardMatches(card, q);
       card.hidden = !hit;
       if (hit) shown++;
     });
-    setTotal(q ? shown : cards.length);
-    empty.hidden = shown !== 0;
+    setTotal(shown);
+    if (empty) empty.hidden = shown !== 0;
+  }
+
+  search.addEventListener('input', applyFilter);
+  if (sizeSel) sizeSel.addEventListener('change', function () {
+    sizeRange = sizeSel.value;
+    applyFilter();
+  });
+  if (catBar) catBar.addEventListener('click', function (e) {
+    var btn = e.target.closest('.games-cat');
+    if (!btn) return;
+    activeCat = btn.getAttribute('data-cat') || 'all';
+    Array.prototype.forEach.call(catBar.querySelectorAll('.games-cat'), function (b) {
+      b.classList.toggle('is-active', b === btn);
+    });
+    applyFilter();
   });
 
   var ruffleReady = null;
@@ -198,6 +250,7 @@
     nameEl.textContent = card.getAttribute('data-title') || '';
     stageBox.style.setProperty('--g-ratio', (w / h).toFixed(4));
     toolbar.hidden = true;
+    catBar.hidden = true;
     grid.hidden = true;
     empty.hidden = true;
     playerBox.hidden = false;
@@ -257,6 +310,7 @@
     stopPlayer();
     playerBox.hidden = true;
     toolbar.hidden = false;
+    catBar.hidden = false;
     grid.hidden = false;
     activeCard = null;
     setStatus('');

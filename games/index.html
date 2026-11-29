@@ -150,7 +150,7 @@
   </li>
         <li class="menu-item menu-item-games">
 
-    <a href="/games/" rel="section"><i class="fa fa-gamepad fa-fw"></i>休闲<span class="badge">194</span></a>
+    <a href="/games/" rel="section"><i class="fa fa-gamepad fa-fw"></i>休闲<span class="badge">198</span></a>
 
   </li>
       <li class="menu-item menu-item-search">
@@ -227,14 +227,39 @@
       <div class="post-body">
           <link rel="stylesheet" href="/games/assets/arcade.css">
 
-<div class="games-page" id="games-page" data-root="/games/">
+<div class="games-page" id="games-page" data-root="/games/"
+     data-i18n-before="共 "
+     data-i18n-after=" 款"
+     data-i18n-empty="没有匹配的游戏">
   <div class="games-toolbar" id="games-toolbar">
     <label class="games-search-box">
       <i class="fa fa-search" aria-hidden="true"></i>
       <input type="search" id="games-search" placeholder="搜索游戏" autocomplete="off">
     </label>
+    <label class="games-size-box">
+      <i class="fa fa-filter" aria-hidden="true"></i>
+      <select id="games-size">
+        <option value="all">不限</option>
+        <option value="small">小游戏 <1MB</option>
+        <option value="medium">中等 1-10MB</option>
+        <option value="large">大游戏 >10MB</option>
+      </select>
+    </label>
     <span class="games-total" id="games-total"></span>
   </div>
+
+  <nav class="games-cats" id="games-cats" aria-label="全部">
+    <button type="button" class="games-cat is-active" data-cat="all">全部</button>
+    <button type="button" class="games-cat" data-cat="shooter">射击枪战</button>
+    <button type="button" class="games-cat" data-cat="rpg">角色扮演</button>
+    <button type="button" class="games-cat" data-cat="puzzle">益智解谜</button>
+    <button type="button" class="games-cat" data-cat="strategy">策略战争</button>
+    <button type="button" class="games-cat" data-cat="racing">竞速驾驶</button>
+    <button type="button" class="games-cat" data-cat="sports">体育棋牌</button>
+    <button type="button" class="games-cat" data-cat="casual">休闲娱乐</button>
+    <button type="button" class="games-cat" data-cat="action">动作冒险</button>
+    <button type="button" class="games-cat" data-cat="other">其它</button>
+  </nav>
 
   <div class="games-grid" id="games-grid">
     <a class="games-card" href="javascript:void(0)" title="奥运会田径赛2005"
@@ -242,7 +267,12 @@
        data-title="奥运会田径赛2005"
        data-file="奥运会田径赛2005.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="sports"
+       data-bytes="718149"
+       data-pinyin="aoyunhuitianjingsai2005"
+       data-initials="ayhtjs2"
+       data-alias="Helsinki Summer Games 2005">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%A5%A5%E8%BF%90%E4%BC%9A%E7%94%B0%E5%BE%84%E8%B5%9B2005.webp" alt="奥运会田径赛2005" loading="lazy">
       </div>
@@ -251,12 +281,36 @@
         <span class="games-size">701.3 KB</span>
       </div>
     </a>
+    <a class="games-card" href="javascript:void(0)" title="冰象狂飙"
+       data-id="冰象狂飙"
+       data-title="冰象狂飙"
+       data-file="冰象狂飙.swf"
+       data-w="550"
+       data-h="450"
+       data-category="racing"
+       data-bytes="94328"
+       data-pinyin="bingxiangkuangbiao"
+       data-initials="bxkb"
+       data-alias="MAMMOTH">
+      <div class="games-cover" style="background: #f4f6fa">
+        <img src="/games/swf/%E5%86%B0%E8%B1%A1%E7%8B%82%E9%A3%99.webp" alt="冰象狂飙" loading="lazy">
+      </div>
+      <div class="games-meta">
+        <span class="games-name">冰象狂飙</span>
+        <span class="games-size">92.1 KB</span>
+      </div>
+    </a>
     <a class="games-card" href="javascript:void(0)" title="宠物连连看(新)跳关版"
        data-id="宠物连连看(新)跳关版"
        data-title="宠物连连看(新)跳关版"
        data-file="宠物连连看(新)跳关版.swf"
        data-w="740"
-       data-h="510">
+       data-h="510"
+       data-category="puzzle"
+       data-bytes="292529"
+       data-pinyin="chongwulianliankan(xin)tiaoguanban"
+       data-initials="cwllk(x)tgb"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%AE%A0%E7%89%A9%E8%BF%9E%E8%BF%9E%E7%9C%8B(%E6%96%B0)%E8%B7%B3%E5%85%B3%E7%89%88.webp" alt="宠物连连看(新)跳关版" loading="lazy">
       </div>
@@ -270,7 +324,12 @@
        data-title="宠物连连看2.5"
        data-file="宠物连连看2.5.swf"
        data-w="740"
-       data-h="510">
+       data-h="510"
+       data-category="puzzle"
+       data-bytes="355863"
+       data-pinyin="chongwulianliankan2.5"
+       data-initials="cwllk2"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%AE%A0%E7%89%A9%E8%BF%9E%E8%BF%9E%E7%9C%8B2.5.webp" alt="宠物连连看2.5" loading="lazy">
       </div>
@@ -284,7 +343,12 @@
        data-title="宠物连连看2.6"
        data-file="宠物连连看2.6.swf"
        data-w="740"
-       data-h="510">
+       data-h="510"
+       data-category="puzzle"
+       data-bytes="355732"
+       data-pinyin="chongwulianliankan2.6"
+       data-initials="cwllk2"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%AE%A0%E7%89%A9%E8%BF%9E%E8%BF%9E%E7%9C%8B2.6.webp" alt="宠物连连看2.6" loading="lazy">
       </div>
@@ -298,7 +362,12 @@
        data-title="宠物连连看3.1"
        data-file="宠物连连看3.1.swf"
        data-w="740"
-       data-h="510">
+       data-h="510"
+       data-category="puzzle"
+       data-bytes="417980"
+       data-pinyin="chongwulianliankan3.1"
+       data-initials="cwllk3"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%AE%A0%E7%89%A9%E8%BF%9E%E8%BF%9E%E7%9C%8B3.1.webp" alt="宠物连连看3.1" loading="lazy">
       </div>
@@ -312,7 +381,12 @@
        data-title="宠物连连看卡哇伊版"
        data-file="宠物连连看卡哇伊版.swf"
        data-w="540"
-       data-h="400">
+       data-h="400"
+       data-category="puzzle"
+       data-bytes="742600"
+       data-pinyin="chongwulianliankankawayiban"
+       data-initials="cwllkkwyb"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%AE%A0%E7%89%A9%E8%BF%9E%E8%BF%9E%E7%9C%8B%E5%8D%A1%E5%93%87%E4%BC%8A%E7%89%88.webp" alt="宠物连连看卡哇伊版" loading="lazy">
       </div>
@@ -326,7 +400,12 @@
        data-title="达维登科网球游戏"
        data-file="达维登科网球游戏.swf"
        data-w="600"
-       data-h="600">
+       data-h="600"
+       data-category="sports"
+       data-bytes="1124151"
+       data-pinyin="daweidengkewangqiuyouxi"
+       data-initials="dwdkwqyx"
+       data-alias="Tennis">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E8%BE%BE%E7%BB%B4%E7%99%BB%E7%A7%91%E7%BD%91%E7%90%83%E6%B8%B8%E6%88%8F.webp" alt="达维登科网球游戏" loading="lazy">
       </div>
@@ -340,7 +419,12 @@
        data-title="大炮轰小人2"
        data-file="大炮轰小人2.swf"
        data-w="690"
-       data-h="460">
+       data-h="460"
+       data-category="puzzle"
+       data-bytes="6334694"
+       data-pinyin="dapaohongxiaoren2"
+       data-initials="dphxr2"
+       data-alias="notDoppler">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%A4%A7%E7%82%AE%E8%BD%B0%E5%B0%8F%E4%BA%BA2.webp" alt="大炮轰小人2" loading="lazy">
       </div>
@@ -354,7 +438,12 @@
        data-title="大鱼吃小鱼2"
        data-file="大鱼吃小鱼2.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="casual"
+       data-bytes="455622"
+       data-pinyin="dayuchixiaoyu2"
+       data-initials="dycxy2"
+       data-alias="Feeding Frenzy 2">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%A4%A7%E9%B1%BC%E5%90%83%E5%B0%8F%E9%B1%BC2.webp" alt="大鱼吃小鱼2" loading="lazy">
       </div>
@@ -368,7 +457,12 @@
        data-title="盗版三国志1.4测试版"
        data-file="盗版三国志1.4测试版.swf"
        data-w="800"
-       data-h="670">
+       data-h="670"
+       data-category="strategy"
+       data-bytes="9032077"
+       data-pinyin="daobansanguozhi1.4ceshiban"
+       data-initials="dbsgz1csb"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E7%9B%97%E7%89%88%E4%B8%89%E5%9B%BD%E5%BF%971.4%E6%B5%8B%E8%AF%95%E7%89%88.webp" alt="盗版三国志1.4测试版" loading="lazy">
       </div>
@@ -382,7 +476,12 @@
        data-title="盗版三国志正式版"
        data-file="盗版三国志正式版.swf"
        data-w="800"
-       data-h="670">
+       data-h="670"
+       data-category="strategy"
+       data-bytes="9917977"
+       data-pinyin="daobansanguozhizhengshiban"
+       data-initials="dbsgzzsb"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E7%9B%97%E7%89%88%E4%B8%89%E5%9B%BD%E5%BF%97%E6%AD%A3%E5%BC%8F%E7%89%88.webp" alt="盗版三国志正式版" loading="lazy">
       </div>
@@ -396,7 +495,12 @@
        data-title="德州扑克"
        data-file="德州扑克.swf"
        data-w="590"
-       data-h="495">
+       data-h="495"
+       data-category="sports"
+       data-bytes="998849"
+       data-pinyin="dezhoupuke"
+       data-initials="dzpk"
+       data-alias="Texas Hold'em">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%BE%B7%E5%B7%9E%E6%89%91%E5%85%8B.webp" alt="德州扑克" loading="lazy">
       </div>
@@ -410,7 +514,12 @@
        data-title="德州扑克2"
        data-file="德州扑克2.swf"
        data-w="800"
-       data-h="600">
+       data-h="600"
+       data-category="sports"
+       data-bytes="10066912"
+       data-pinyin="dezhoupuke2"
+       data-initials="dzpk2"
+       data-alias="Texas Hold'em 2">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%BE%B7%E5%B7%9E%E6%89%91%E5%85%8B2.webp" alt="德州扑克2" loading="lazy">
       </div>
@@ -424,7 +533,12 @@
        data-title="地图战争"
        data-file="地图战争.swf"
        data-w="700"
-       data-h="500">
+       data-h="500"
+       data-category="strategy"
+       data-bytes="2155055"
+       data-pinyin="dituzhanzheng"
+       data-initials="dtzz"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%9C%B0%E5%9B%BE%E6%88%98%E4%BA%89.webp" alt="地图战争" loading="lazy">
       </div>
@@ -438,7 +552,12 @@
        data-title="地图战争2"
        data-file="地图战争2.swf"
        data-w="700"
-       data-h="500">
+       data-h="500"
+       data-category="strategy"
+       data-bytes="2223278"
+       data-pinyin="dituzhanzheng2"
+       data-initials="dtzz2"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%9C%B0%E5%9B%BE%E6%88%98%E4%BA%892.webp" alt="地图战争2" loading="lazy">
       </div>
@@ -452,7 +571,12 @@
        data-title="地图战争2中文版"
        data-file="地图战争2中文版.swf"
        data-w="700"
-       data-h="500">
+       data-h="500"
+       data-category="strategy"
+       data-bytes="9264529"
+       data-pinyin="dituzhanzheng2zhongwenban"
+       data-initials="dtzz2zwb"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%9C%B0%E5%9B%BE%E6%88%98%E4%BA%892%E4%B8%AD%E6%96%87%E7%89%88.webp" alt="地图战争2中文版" loading="lazy">
       </div>
@@ -466,7 +590,12 @@
        data-title="都市摩天楼"
        data-file="都市摩天楼.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="strategy"
+       data-bytes="3026905"
+       data-pinyin="dushimotianlou"
+       data-initials="dsmtl"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%83%BD%E5%B8%82%E6%91%A9%E5%A4%A9%E6%A5%BC.webp" alt="都市摩天楼" loading="lazy">
       </div>
@@ -480,7 +609,12 @@
        data-title="二战前线2超级版"
        data-file="二战前线2超级版.swf"
        data-w="590"
-       data-h="400">
+       data-h="400"
+       data-category="shooter"
+       data-bytes="15074837"
+       data-pinyin="erzhanqianxian2chaojiban"
+       data-initials="ezqx2cjb"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E4%BA%8C%E6%88%98%E5%89%8D%E7%BA%BF2%E8%B6%85%E7%BA%A7%E7%89%88.webp" alt="二战前线2超级版" loading="lazy">
       </div>
@@ -494,7 +628,12 @@
        data-title="愤怒的小鸟HD2.6"
        data-file="愤怒的小鸟HD2.6.swf"
        data-w="960"
-       data-h="540">
+       data-h="540"
+       data-category="puzzle"
+       data-bytes="9301157"
+       data-pinyin="fennudexiaoniaoHD2.6"
+       data-initials="fndxnH"
+       data-alias="Angry Birds">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%84%A4%E6%80%92%E7%9A%84%E5%B0%8F%E9%B8%9FHD2.6.webp" alt="愤怒的小鸟HD2.6" loading="lazy">
       </div>
@@ -508,7 +647,12 @@
        data-title="疯狂小人战斗"
        data-file="疯狂小人战斗.swf"
        data-w="600"
-       data-h="400">
+       data-h="400"
+       data-category="action"
+       data-bytes="2731421"
+       data-pinyin="fengkuangxiaorenzhandou"
+       data-initials="fkxrzd"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E7%96%AF%E7%8B%82%E5%B0%8F%E4%BA%BA%E6%88%98%E6%96%97.webp" alt="疯狂小人战斗" loading="lazy">
       </div>
@@ -522,7 +666,12 @@
        data-title="割绳子"
        data-file="割绳子.swf"
        data-w="800"
-       data-h="450">
+       data-h="450"
+       data-category="puzzle"
+       data-bytes="4753024"
+       data-pinyin="geshengzi"
+       data-initials="gsz"
+       data-alias="Cut the Rope">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%89%B2%E7%BB%B3%E5%AD%90.webp" alt="割绳子" loading="lazy">
       </div>
@@ -536,7 +685,12 @@
        data-title="乖乖猪世界1.2"
        data-file="乖乖猪世界1.2.swf"
        data-w="500"
-       data-h="300">
+       data-h="300"
+       data-category="rpg"
+       data-bytes="1801204"
+       data-pinyin="guaiguaizhushijie1.2"
+       data-initials="ggzsj1"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E4%B9%96%E4%B9%96%E7%8C%AA%E4%B8%96%E7%95%8C1.2.webp" alt="乖乖猪世界1.2" loading="lazy">
       </div>
@@ -550,7 +704,12 @@
        data-title="乖乖猪世界2.4疯狂版"
        data-file="乖乖猪世界2.4疯狂版.swf"
        data-w="500"
-       data-h="300">
+       data-h="300"
+       data-category="rpg"
+       data-bytes="4449546"
+       data-pinyin="guaiguaizhushijie2.4fengkuangban"
+       data-initials="ggzsj2fkb"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E4%B9%96%E4%B9%96%E7%8C%AA%E4%B8%96%E7%95%8C2.4%E7%96%AF%E7%8B%82%E7%89%88.webp" alt="乖乖猪世界2.4疯狂版" loading="lazy">
       </div>
@@ -564,7 +723,12 @@
        data-title="乖乖猪世界2.5魔族的叛逆"
        data-file="乖乖猪世界2.5魔族的叛逆.swf"
        data-w="500"
-       data-h="300">
+       data-h="300"
+       data-category="rpg"
+       data-bytes="4527831"
+       data-pinyin="guaiguaizhushijie2.5mozudepanni"
+       data-initials="ggzsj2mzdpn"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E4%B9%96%E4%B9%96%E7%8C%AA%E4%B8%96%E7%95%8C2.5%E9%AD%94%E6%97%8F%E7%9A%84%E5%8F%9B%E9%80%86.webp" alt="乖乖猪世界2.5魔族的叛逆" loading="lazy">
       </div>
@@ -578,7 +742,12 @@
        data-title="果冻军团"
        data-file="果冻军团.swf"
        data-w="800"
-       data-h="600">
+       data-h="600"
+       data-category="strategy"
+       data-bytes="9931933"
+       data-pinyin="guodongjuntuan"
+       data-initials="gdjt"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%9E%9C%E5%86%BB%E5%86%9B%E5%9B%A2.webp" alt="果冻军团" loading="lazy">
       </div>
@@ -592,7 +761,12 @@
        data-title="海绵宝宝2"
        data-file="海绵宝宝2.swf"
        data-w="600"
-       data-h="400">
+       data-h="400"
+       data-category="casual"
+       data-bytes="1235107"
+       data-pinyin="haimianbaobao2"
+       data-initials="hmbb2"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D2.webp" alt="海绵宝宝2" loading="lazy">
       </div>
@@ -606,7 +780,12 @@
        data-title="海绵宝宝爱清洁"
        data-file="海绵宝宝爱清洁.swf"
        data-w="400"
-       data-h="500">
+       data-h="500"
+       data-category="casual"
+       data-bytes="3006986"
+       data-pinyin="haimianbaobaoaiqingjie"
+       data-initials="hmbbaqj"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E7%88%B1%E6%B8%85%E6%B4%81.webp" alt="海绵宝宝爱清洁" loading="lazy">
       </div>
@@ -620,7 +799,12 @@
        data-title="海绵宝宝爱糖果2关卡全开版"
        data-file="海绵宝宝爱糖果2关卡全开版.swf"
        data-w="700"
-       data-h="500">
+       data-h="500"
+       data-category="puzzle"
+       data-bytes="5649643"
+       data-pinyin="haimianbaobaoaitangguo2guanqiaquankaiban"
+       data-initials="hmbbatg2gqqkb"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E7%88%B1%E7%B3%96%E6%9E%9C2%E5%85%B3%E5%8D%A1%E5%85%A8%E5%BC%80%E7%89%88.webp" alt="海绵宝宝爱糖果2关卡全开版" loading="lazy">
       </div>
@@ -634,7 +818,12 @@
        data-title="海绵宝宝爆破工程师"
        data-file="海绵宝宝爆破工程师.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="puzzle"
+       data-bytes="9272920"
+       data-pinyin="haimianbaobaobaopogongchengshi"
+       data-initials="hmbbbpgcs"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E7%88%86%E7%A0%B4%E5%B7%A5%E7%A8%8B%E5%B8%88.webp" alt="海绵宝宝爆破工程师" loading="lazy">
       </div>
@@ -648,7 +837,12 @@
        data-title="海绵宝宝闯海底"
        data-file="海绵宝宝闯海底.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="action"
+       data-bytes="3483288"
+       data-pinyin="haimianbaobaochuanghaidi"
+       data-initials="hmbbchd"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E9%97%AF%E6%B5%B7%E5%BA%95.webp" alt="海绵宝宝闯海底" loading="lazy">
       </div>
@@ -662,7 +856,12 @@
        data-title="海绵宝宝的水母推盘游戏"
        data-file="海绵宝宝的水母推盘游戏.swf"
        data-w="600"
-       data-h="400">
+       data-h="400"
+       data-category="sports"
+       data-bytes="571186"
+       data-pinyin="haimianbaobaodeshuimutuipanyouxi"
+       data-initials="hmbbdsmtpyx"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E7%9A%84%E6%B0%B4%E6%AF%8D%E6%8E%A8%E7%9B%98%E6%B8%B8%E6%88%8F.webp" alt="海绵宝宝的水母推盘游戏" loading="lazy">
       </div>
@@ -676,7 +875,12 @@
        data-title="海绵宝宝格斗"
        data-file="海绵宝宝格斗.swf"
        data-w="600"
-       data-h="400">
+       data-h="400"
+       data-category="action"
+       data-bytes="2127832"
+       data-pinyin="haimianbaobaogedou"
+       data-initials="hmbbgd"
+       data-alias="SpongeBob Beef Rumble">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E6%A0%BC%E6%96%97.webp" alt="海绵宝宝格斗" loading="lazy">
       </div>
@@ -690,7 +894,12 @@
        data-title="海绵宝宝海底格斗"
        data-file="海绵宝宝海底格斗.swf"
        data-w="600"
-       data-h="450">
+       data-h="450"
+       data-category="action"
+       data-bytes="8060342"
+       data-pinyin="haimianbaobaohaidigedou"
+       data-initials="hmbbhdgd"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E6%B5%B7%E5%BA%95%E6%A0%BC%E6%96%97.webp" alt="海绵宝宝海底格斗" loading="lazy">
       </div>
@@ -704,7 +913,12 @@
        data-title="海绵宝宝可爱对对碰"
        data-file="海绵宝宝可爱对对碰.swf"
        data-w="750"
-       data-h="600">
+       data-h="600"
+       data-category="puzzle"
+       data-bytes="2196866"
+       data-pinyin="haimianbaobaokeaiduiduipeng"
+       data-initials="hmbbkaddp"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E5%8F%AF%E7%88%B1%E5%AF%B9%E5%AF%B9%E7%A2%B0.webp" alt="海绵宝宝可爱对对碰" loading="lazy">
       </div>
@@ -718,7 +932,12 @@
        data-title="海绵宝宝连连看"
        data-file="海绵宝宝连连看.swf"
        data-w="650"
-       data-h="450">
+       data-h="450"
+       data-category="puzzle"
+       data-bytes="621582"
+       data-pinyin="haimianbaobaolianliankan"
+       data-initials="hmbbllk"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E8%BF%9E%E8%BF%9E%E7%9C%8B.webp" alt="海绵宝宝连连看" loading="lazy">
       </div>
@@ -732,7 +951,12 @@
        data-title="海绵宝宝泡泡堂"
        data-file="海绵宝宝泡泡堂.swf"
        data-w="600"
-       data-h="400">
+       data-h="400"
+       data-category="casual"
+       data-bytes="1841027"
+       data-pinyin="haimianbaobaopaopaotang"
+       data-initials="hmbbppt"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E6%B3%A1%E6%B3%A1%E5%A0%82.webp" alt="海绵宝宝泡泡堂" loading="lazy">
       </div>
@@ -746,7 +970,12 @@
        data-title="海绵宝宝泡泡战"
        data-file="海绵宝宝泡泡战.swf"
        data-w="800"
-       data-h="600">
+       data-h="600"
+       data-category="shooter"
+       data-bytes="2585267"
+       data-pinyin="haimianbaobaopaopaozhan"
+       data-initials="hmbbppz"
+       data-alias="SpongeBob SquarePants Bubble Battle">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E6%B3%A1%E6%B3%A1%E6%88%98.webp" alt="海绵宝宝泡泡战" loading="lazy">
       </div>
@@ -760,7 +989,12 @@
        data-title="海绵宝宝披萨店"
        data-file="海绵宝宝披萨店.swf"
        data-w="960"
-       data-h="500">
+       data-h="500"
+       data-category="casual"
+       data-bytes="3016736"
+       data-pinyin="haimianbaobaopisadian"
+       data-initials="hmbbpsd"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E6%8A%AB%E8%90%A8%E5%BA%97.webp" alt="海绵宝宝披萨店" loading="lazy">
       </div>
@@ -774,7 +1008,12 @@
        data-title="海绵宝宝拳击"
        data-file="海绵宝宝拳击.swf"
        data-w="500"
-       data-h="375">
+       data-h="375"
+       data-category="action"
+       data-bytes="1442080"
+       data-pinyin="haimianbaobaoquanji"
+       data-initials="hmbbqj"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E6%8B%B3%E5%87%BB.webp" alt="海绵宝宝拳击" loading="lazy">
       </div>
@@ -788,7 +1027,12 @@
        data-title="海绵宝宝赛车中文版"
        data-file="海绵宝宝赛车中文版.swf"
        data-w="600"
-       data-h="400">
+       data-h="400"
+       data-category="racing"
+       data-bytes="1584327"
+       data-pinyin="haimianbaobaosaichezhongwenban"
+       data-initials="hmbbsczwb"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E8%B5%9B%E8%BD%A6%E4%B8%AD%E6%96%87%E7%89%88.webp" alt="海绵宝宝赛车中文版" loading="lazy">
       </div>
@@ -802,7 +1046,12 @@
        data-title="海绵宝宝水母大师赛"
        data-file="海绵宝宝水母大师赛.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="sports"
+       data-bytes="5813532"
+       data-pinyin="haimianbaobaoshuimudashisai"
+       data-initials="hmbbsmdss"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E6%B0%B4%E6%AF%8D%E5%A4%A7%E5%B8%88%E8%B5%9B.webp" alt="海绵宝宝水母大师赛" loading="lazy">
       </div>
@@ -816,7 +1065,12 @@
        data-title="海绵宝宝送披萨"
        data-file="海绵宝宝送披萨.swf"
        data-w="500"
-       data-h="320">
+       data-h="320"
+       data-category="action"
+       data-bytes="596099"
+       data-pinyin="haimianbaobaosongpisa"
+       data-initials="hmbbsps"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E9%80%81%E6%8A%AB%E8%90%A8.webp" alt="海绵宝宝送披萨" loading="lazy">
       </div>
@@ -830,7 +1084,12 @@
        data-title="海绵宝宝投报员"
        data-file="海绵宝宝投报员.swf"
        data-w="500"
-       data-h="400">
+       data-h="400"
+       data-category="casual"
+       data-bytes="547100"
+       data-pinyin="haimianbaobaotoubaoyuan"
+       data-initials="hmbbtby"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E6%8A%95%E6%8A%A5%E5%91%98.webp" alt="海绵宝宝投报员" loading="lazy">
       </div>
@@ -844,7 +1103,12 @@
        data-title="海绵宝宝玩泡泡2"
        data-file="海绵宝宝玩泡泡2.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="casual"
+       data-bytes="1760848"
+       data-pinyin="haimianbaobaowanpaopao2"
+       data-initials="hmbbwpp2"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E7%8E%A9%E6%B3%A1%E6%B3%A12.webp" alt="海绵宝宝玩泡泡2" loading="lazy">
       </div>
@@ -858,7 +1122,12 @@
        data-title="海绵宝宝玩泡泡龙"
        data-file="海绵宝宝玩泡泡龙.swf"
        data-w="660"
-       data-h="495">
+       data-h="495"
+       data-category="puzzle"
+       data-bytes="831693"
+       data-pinyin="haimianbaobaowanpaopaolong"
+       data-initials="hmbbwppl"
+       data-alias="SpongeBob Bubble Pop">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E7%8E%A9%E6%B3%A1%E6%B3%A1%E9%BE%99.webp" alt="海绵宝宝玩泡泡龙" loading="lazy">
       </div>
@@ -872,7 +1141,12 @@
        data-title="海绵宝宝与恶魔城"
        data-file="海绵宝宝与恶魔城.swf"
        data-w="600"
-       data-h="300">
+       data-h="300"
+       data-category="action"
+       data-bytes="3060189"
+       data-pinyin="haimianbaobaoyuemocheng"
+       data-initials="hmbbyemc"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D%E4%B8%8E%E6%81%B6%E9%AD%94%E5%9F%8E.webp" alt="海绵宝宝与恶魔城" loading="lazy">
       </div>
@@ -886,7 +1160,12 @@
        data-title="合金弹头另类水枪版"
        data-file="合金弹头另类水枪版.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="shooter"
+       data-bytes="7948500"
+       data-pinyin="hejindantoulingleishuiqiangban"
+       data-initials="hjdtllsqb"
+       data-alias="Aqua">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%90%88%E9%87%91%E5%BC%B9%E5%A4%B4%E5%8F%A6%E7%B1%BB%E6%B0%B4%E6%9E%AA%E7%89%88.webp" alt="合金弹头另类水枪版" loading="lazy">
       </div>
@@ -900,7 +1179,12 @@
        data-title="环保麻将"
        data-file="环保麻将.swf"
        data-w="450"
-       data-h="400">
+       data-h="400"
+       data-category="sports"
+       data-bytes="713963"
+       data-pinyin="huanbaomajiang"
+       data-initials="hbmj"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E7%8E%AF%E4%BF%9D%E9%BA%BB%E5%B0%86.webp" alt="环保麻将" loading="lazy">
       </div>
@@ -914,7 +1198,12 @@
        data-title="黄金矿工"
        data-file="黄金矿工.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="casual"
+       data-bytes="117390"
+       data-pinyin="huangjinkuanggong"
+       data-initials="hjkg"
+       data-alias="Gold Miner">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%BB%84%E9%87%91%E7%9F%BF%E5%B7%A5.webp" alt="黄金矿工" loading="lazy">
       </div>
@@ -928,7 +1217,12 @@
        data-title="活力熊麻将"
        data-file="活力熊麻将.swf"
        data-w="522"
-       data-h="460">
+       data-h="460"
+       data-category="sports"
+       data-bytes="1514079"
+       data-pinyin="huolixiongmajiang"
+       data-initials="hlxmj"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B4%BB%E5%8A%9B%E7%86%8A%E9%BA%BB%E5%B0%86.webp" alt="活力熊麻将" loading="lazy">
       </div>
@@ -942,7 +1236,12 @@
        data-title="火柴人打羽毛球"
        data-file="火柴人打羽毛球.swf"
        data-w="640"
-       data-h="426">
+       data-h="426"
+       data-category="sports"
+       data-bytes="3567799"
+       data-pinyin="huochairendayumaoqiu"
+       data-initials="hcrdymq"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E7%81%AB%E6%9F%B4%E4%BA%BA%E6%89%93%E7%BE%BD%E6%AF%9B%E7%90%83.webp" alt="火柴人打羽毛球" loading="lazy">
       </div>
@@ -956,7 +1255,12 @@
        data-title="僵尸危机1"
        data-file="僵尸危机1.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="shooter"
+       data-bytes="699512"
+       data-pinyin="jiangshiweiji1"
+       data-initials="jswj1"
+       data-alias="Boxhead">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%83%B5%E5%B0%B8%E5%8D%B1%E6%9C%BA1.webp" alt="僵尸危机1" loading="lazy">
       </div>
@@ -970,7 +1274,12 @@
        data-title="僵尸危机2：房间版"
        data-file="僵尸危机2：房间版.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="shooter"
+       data-bytes="1874637"
+       data-pinyin="jiangshiweiji2：fangjianban"
+       data-initials="jswj2fjb"
+       data-alias="Boxhead: The Rooms">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%83%B5%E5%B0%B8%E5%8D%B1%E6%9C%BA2%EF%BC%9A%E6%88%BF%E9%97%B4%E7%89%88.webp" alt="僵尸危机2：房间版" loading="lazy">
       </div>
@@ -984,7 +1293,12 @@
        data-title="僵尸危机4"
        data-file="僵尸危机4.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="shooter"
+       data-bytes="2445316"
+       data-pinyin="jiangshiweiji4"
+       data-initials="jswj4"
+       data-alias="Boxhead: More Rooms">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%83%B5%E5%B0%B8%E5%8D%B1%E6%9C%BA4.webp" alt="僵尸危机4" loading="lazy">
       </div>
@@ -998,7 +1312,12 @@
        data-title="街机三国志"
        data-file="街机三国志.swf"
        data-w="420"
-       data-h="280">
+       data-h="280"
+       data-category="action"
+       data-bytes="3197597"
+       data-pinyin="jiejisanguozhi"
+       data-initials="jjsgz"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E8%A1%97%E6%9C%BA%E4%B8%89%E5%9B%BD%E5%BF%97.webp" alt="街机三国志" loading="lazy">
       </div>
@@ -1012,7 +1331,12 @@
        data-title="可爱过山车"
        data-file="可爱过山车.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="racing"
+       data-bytes="1155910"
+       data-pinyin="keaiguoshanche"
+       data-initials="kagsc"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%8F%AF%E7%88%B1%E8%BF%87%E5%B1%B1%E8%BD%A6.webp" alt="可爱过山车" loading="lazy">
       </div>
@@ -1026,7 +1350,12 @@
        data-title="狂扁小朋友"
        data-file="狂扁小朋友.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="action"
+       data-bytes="2754896"
+       data-pinyin="kuangbianxiaopengyou"
+       data-initials="kbxpy"
+       data-alias="Dad n Me">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E7%8B%82%E6%89%81%E5%B0%8F%E6%9C%8B%E5%8F%8B.webp" alt="狂扁小朋友" loading="lazy">
       </div>
@@ -1040,7 +1369,12 @@
        data-title="雷巴的冒险1.2"
        data-file="雷巴的冒险1.2.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="3667502"
+       data-pinyin="leibademaoxian1.2"
+       data-initials="lbdmx1"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A91.2.webp" alt="雷巴的冒险1.2" loading="lazy">
       </div>
@@ -1054,7 +1388,12 @@
        data-title="雷巴的冒险1.4"
        data-file="雷巴的冒险1.4.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="4100743"
+       data-pinyin="leibademaoxian1.4"
+       data-initials="lbdmx1"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A91.4.webp" alt="雷巴的冒险1.4" loading="lazy">
       </div>
@@ -1068,7 +1407,12 @@
        data-title="雷巴的冒险1.8改"
        data-file="雷巴的冒险1.8改.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="4423873"
+       data-pinyin="leibademaoxian1.8gai"
+       data-initials="lbdmx1g"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A91.8%E6%94%B9.webp" alt="雷巴的冒险1.8改" loading="lazy">
       </div>
@@ -1082,7 +1426,12 @@
        data-title="雷巴的冒险2.0"
        data-file="雷巴的冒险2.0.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="4618086"
+       data-pinyin="leibademaoxian2.0"
+       data-initials="lbdmx2"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.0.webp" alt="雷巴的冒险2.0" loading="lazy">
       </div>
@@ -1096,7 +1445,12 @@
        data-title="雷巴的冒险2.1"
        data-file="雷巴的冒险2.1.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="5044011"
+       data-pinyin="leibademaoxian2.1"
+       data-initials="lbdmx2"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.1.webp" alt="雷巴的冒险2.1" loading="lazy">
       </div>
@@ -1110,7 +1464,12 @@
        data-title="雷巴的冒险2.1无敌版"
        data-file="雷巴的冒险2.1无敌版.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="5039353"
+       data-pinyin="leibademaoxian2.1wudiban"
+       data-initials="lbdmx2wdb"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.1%E6%97%A0%E6%95%8C%E7%89%88.webp" alt="雷巴的冒险2.1无敌版" loading="lazy">
       </div>
@@ -1124,7 +1483,12 @@
        data-title="雷巴的冒险2.2"
        data-file="雷巴的冒险2.2.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="6221008"
+       data-pinyin="leibademaoxian2.2"
+       data-initials="lbdmx2"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.2.webp" alt="雷巴的冒险2.2" loading="lazy">
       </div>
@@ -1138,7 +1502,12 @@
        data-title="雷巴的冒险2.2改"
        data-file="雷巴的冒险2.2改.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="9822573"
+       data-pinyin="leibademaoxian2.2gai"
+       data-initials="lbdmx2g"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.2%E6%94%B9.webp" alt="雷巴的冒险2.2改" loading="lazy">
       </div>
@@ -1152,7 +1521,12 @@
        data-title="雷巴的冒险2.2无敌版"
        data-file="雷巴的冒险2.2无敌版.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="6215905"
+       data-pinyin="leibademaoxian2.2wudiban"
+       data-initials="lbdmx2wdb"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.2%E6%97%A0%E6%95%8C%E7%89%88.webp" alt="雷巴的冒险2.2无敌版" loading="lazy">
       </div>
@@ -1166,7 +1540,12 @@
        data-title="雷巴的冒险2.3"
        data-file="雷巴的冒险2.3.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="8459896"
+       data-pinyin="leibademaoxian2.3"
+       data-initials="lbdmx2"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.3.webp" alt="雷巴的冒险2.3" loading="lazy">
       </div>
@@ -1180,7 +1559,12 @@
        data-title="雷巴的冒险2.3无敌版"
        data-file="雷巴的冒险2.3无敌版.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="8459890"
+       data-pinyin="leibademaoxian2.3wudiban"
+       data-initials="lbdmx2wdb"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.3%E6%97%A0%E6%95%8C%E7%89%88.webp" alt="雷巴的冒险2.3无敌版" loading="lazy">
       </div>
@@ -1194,7 +1578,12 @@
        data-title="雷巴的冒险2.4"
        data-file="雷巴的冒险2.4.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="9637226"
+       data-pinyin="leibademaoxian2.4"
+       data-initials="lbdmx2"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.4.webp" alt="雷巴的冒险2.4" loading="lazy">
       </div>
@@ -1208,7 +1597,12 @@
        data-title="雷巴的冒险2.4改"
        data-file="雷巴的冒险2.4改.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="14380328"
+       data-pinyin="leibademaoxian2.4gai"
+       data-initials="lbdmx2g"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.4%E6%94%B9.webp" alt="雷巴的冒险2.4改" loading="lazy">
       </div>
@@ -1222,7 +1616,12 @@
        data-title="雷巴的冒险2.5"
        data-file="雷巴的冒险2.5.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="11325532"
+       data-pinyin="leibademaoxian2.5"
+       data-initials="lbdmx2"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.5.webp" alt="雷巴的冒险2.5" loading="lazy">
       </div>
@@ -1236,7 +1635,12 @@
        data-title="雷巴的冒险2.5无敌版"
        data-file="雷巴的冒险2.5无敌版.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="11431775"
+       data-pinyin="leibademaoxian2.5wudiban"
+       data-initials="lbdmx2wdb"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.5%E6%97%A0%E6%95%8C%E7%89%88.webp" alt="雷巴的冒险2.5无敌版" loading="lazy">
       </div>
@@ -1250,7 +1654,12 @@
        data-title="雷巴的冒险2.6"
        data-file="雷巴的冒险2.6.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="12753293"
+       data-pinyin="leibademaoxian2.6"
+       data-initials="lbdmx2"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.6.webp" alt="雷巴的冒险2.6" loading="lazy">
       </div>
@@ -1264,7 +1673,12 @@
        data-title="雷巴的冒险2.6无敌版"
        data-file="雷巴的冒险2.6无敌版.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="6264652"
+       data-pinyin="leibademaoxian2.6wudiban"
+       data-initials="lbdmx2wdb"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.6%E6%97%A0%E6%95%8C%E7%89%88.webp" alt="雷巴的冒险2.6无敌版" loading="lazy">
       </div>
@@ -1278,7 +1692,12 @@
        data-title="雷巴的冒险2.6中文版"
        data-file="雷巴的冒险2.6中文版.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="6204755"
+       data-pinyin="leibademaoxian2.6zhongwenban"
+       data-initials="lbdmx2zwb"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.6%E4%B8%AD%E6%96%87%E7%89%88.webp" alt="雷巴的冒险2.6中文版" loading="lazy">
       </div>
@@ -1292,7 +1711,12 @@
        data-title="雷巴的冒险2.6中文无敌版"
        data-file="雷巴的冒险2.6中文无敌版.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="6204812"
+       data-pinyin="leibademaoxian2.6zhongwenwudiban"
+       data-initials="lbdmx2zwwdb"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.6%E4%B8%AD%E6%96%87%E6%97%A0%E6%95%8C%E7%89%88.webp" alt="雷巴的冒险2.6中文无敌版" loading="lazy">
       </div>
@@ -1306,7 +1730,12 @@
        data-title="雷巴的冒险2.7"
        data-file="雷巴的冒险2.7.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="8008476"
+       data-pinyin="leibademaoxian2.7"
+       data-initials="lbdmx2"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.7.webp" alt="雷巴的冒险2.7" loading="lazy">
       </div>
@@ -1320,7 +1749,12 @@
        data-title="雷巴的冒险2.7无敌版"
        data-file="雷巴的冒险2.7无敌版.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="8011139"
+       data-pinyin="leibademaoxian2.7wudiban"
+       data-initials="lbdmx2wdb"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.7%E6%97%A0%E6%95%8C%E7%89%88.webp" alt="雷巴的冒险2.7无敌版" loading="lazy">
       </div>
@@ -1334,7 +1768,12 @@
        data-title="雷巴的冒险2.8"
        data-file="雷巴的冒险2.8.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="32557974"
+       data-pinyin="leibademaoxian2.8"
+       data-initials="lbdmx2"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.8.webp" alt="雷巴的冒险2.8" loading="lazy">
       </div>
@@ -1348,7 +1787,12 @@
        data-title="雷巴的冒险2.9终极无敌完美版"
        data-file="雷巴的冒险2.9终极无敌完美版.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="31130018"
+       data-pinyin="leibademaoxian2.9zhongjiwudiwanmeiban"
+       data-initials="lbdmx2zjwdwmb"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A92.9%E7%BB%88%E6%9E%81%E6%97%A0%E6%95%8C%E5%AE%8C%E7%BE%8E%E7%89%88.webp" alt="雷巴的冒险2.9终极无敌完美版" loading="lazy">
       </div>
@@ -1362,7 +1806,12 @@
        data-title="雷巴的冒险3.0EX汉化版"
        data-file="雷巴的冒险3.0EX汉化版.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="33429034"
+       data-pinyin="leibademaoxian3.0EXhanhuaban"
+       data-initials="lbdmx3hhb"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A93.0EX%E6%B1%89%E5%8C%96%E7%89%88.webp" alt="雷巴的冒险3.0EX汉化版" loading="lazy">
       </div>
@@ -1376,7 +1825,12 @@
        data-title="雷巴的冒险外传汉化版"
        data-file="雷巴的冒险外传汉化版.swf"
        data-w="900"
-       data-h="550">
+       data-h="550"
+       data-category="rpg"
+       data-bytes="18771756"
+       data-pinyin="leibademaoxianwaizhuanhanhuaban"
+       data-initials="lbdmxwzhhb"
+       data-alias="레바의 모험,Leva Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E5%B7%B4%E7%9A%84%E5%86%92%E9%99%A9%E5%A4%96%E4%BC%A0%E6%B1%89%E5%8C%96%E7%89%88.webp" alt="雷巴的冒险外传汉化版" loading="lazy">
       </div>
@@ -1390,7 +1844,12 @@
        data-title="雷电X"
        data-file="雷电X.swf"
        data-w="300"
-       data-h="350">
+       data-h="350"
+       data-category="shooter"
+       data-bytes="2885352"
+       data-pinyin="leidianX"
+       data-initials="ldX"
+       data-alias="Raiden">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%9B%B7%E7%94%B5X.webp" alt="雷电X" loading="lazy">
       </div>
@@ -1399,12 +1858,36 @@
         <span class="games-size">2.8 MB</span>
       </div>
     </a>
+    <a class="games-card" href="javascript:void(0)" title="冒险岛"
+       data-id="冒险岛"
+       data-title="冒险岛"
+       data-file="冒险岛.swf"
+       data-w="560"
+       data-h="490"
+       data-category="action"
+       data-bytes="721627"
+       data-pinyin="maoxiandao"
+       data-initials="mxd"
+       data-alias="MapleStory">
+      <div class="games-cover" style="background: #f4f6fa">
+        <img src="/games/swf/%E5%86%92%E9%99%A9%E5%B2%9B.webp" alt="冒险岛" loading="lazy">
+      </div>
+      <div class="games-meta">
+        <span class="games-name">冒险岛</span>
+        <span class="games-size">704.7 KB</span>
+      </div>
+    </a>
     <a class="games-card" href="javascript:void(0)" title="冒险王(勇者之路)"
        data-id="冒险王(勇者之路)"
        data-title="冒险王(勇者之路)"
        data-file="冒险王(勇者之路).swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="rpg"
+       data-bytes="16391466"
+       data-pinyin="maoxianwang(yongzhezhilu)"
+       data-initials="mxw(yzzl)"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%86%92%E9%99%A9%E7%8E%8B(%E5%8B%87%E8%80%85%E4%B9%8B%E8%B7%AF).webp" alt="冒险王(勇者之路)" loading="lazy">
       </div>
@@ -1418,7 +1901,12 @@
        data-title="冒险王之精灵物语"
        data-file="冒险王之精灵物语.swf"
        data-w="960"
-       data-h="600">
+       data-h="600"
+       data-category="rpg"
+       data-bytes="20615111"
+       data-pinyin="maoxianwangzhijinglingwuyu"
+       data-initials="mxwzjlwy"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%86%92%E9%99%A9%E7%8E%8B%E4%B9%8B%E7%B2%BE%E7%81%B5%E7%89%A9%E8%AF%AD.webp" alt="冒险王之精灵物语" loading="lazy">
       </div>
@@ -1432,7 +1920,12 @@
        data-title="冒险王之铠甲勇士"
        data-file="冒险王之铠甲勇士.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="rpg"
+       data-bytes="13531418"
+       data-pinyin="maoxianwangzhikaijiayongshi"
+       data-initials="mxwzkjys"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%86%92%E9%99%A9%E7%8E%8B%E4%B9%8B%E9%93%A0%E7%94%B2%E5%8B%87%E5%A3%AB.webp" alt="冒险王之铠甲勇士" loading="lazy">
       </div>
@@ -1446,7 +1939,12 @@
        data-title="冒险王之神兵传奇"
        data-file="冒险王之神兵传奇.swf"
        data-w="960"
-       data-h="600">
+       data-h="600"
+       data-category="rpg"
+       data-bytes="25672501"
+       data-pinyin="maoxianwangzhishenbingchuanqi"
+       data-initials="mxwzsbcq"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%86%92%E9%99%A9%E7%8E%8B%E4%B9%8B%E7%A5%9E%E5%85%B5%E4%BC%A0%E5%A5%87.webp" alt="冒险王之神兵传奇" loading="lazy">
       </div>
@@ -1460,7 +1958,12 @@
        data-title="冒险王之双子星"
        data-file="冒险王之双子星.swf"
        data-w="960"
-       data-h="600">
+       data-h="600"
+       data-category="rpg"
+       data-bytes="15456135"
+       data-pinyin="maoxianwangzhishuangzixing"
+       data-initials="mxwzszx"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%86%92%E9%99%A9%E7%8E%8B%E4%B9%8B%E5%8F%8C%E5%AD%90%E6%98%9F.webp" alt="冒险王之双子星" loading="lazy">
       </div>
@@ -1474,7 +1977,12 @@
        data-title="梦幻超人"
        data-file="梦幻超人.swf"
        data-w="600"
-       data-h="330">
+       data-h="330"
+       data-category="action"
+       data-bytes="777898"
+       data-pinyin="menghuanchaoren"
+       data-initials="mhcr"
+       data-alias="無個性戦隊OOオリジナル">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%A2%A6%E5%B9%BB%E8%B6%85%E4%BA%BA.webp" alt="梦幻超人" loading="lazy">
       </div>
@@ -1488,7 +1996,12 @@
        data-title="梦幻超人精装版"
        data-file="梦幻超人精装版.swf"
        data-w="600"
-       data-h="330">
+       data-h="330"
+       data-category="action"
+       data-bytes="3556949"
+       data-pinyin="menghuanchaorenjingzhuangban"
+       data-initials="mhcrjzb"
+       data-alias="無個性戦隊OOオリジナル">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%A2%A6%E5%B9%BB%E8%B6%85%E4%BA%BA%E7%B2%BE%E8%A3%85%E7%89%88.webp" alt="梦幻超人精装版" loading="lazy">
       </div>
@@ -1502,7 +2015,12 @@
        data-title="名人棒球体育场"
        data-file="名人棒球体育场.swf"
        data-w="525"
-       data-h="450">
+       data-h="450"
+       data-category="sports"
+       data-bytes="1560872"
+       data-pinyin="mingrenbangqiutiyuchang"
+       data-initials="mrbqtyc"
+       data-alias="Celebrity Stadium,セレブスタジアム">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%90%8D%E4%BA%BA%E6%A3%92%E7%90%83%E4%BD%93%E8%82%B2%E5%9C%BA.webp" alt="名人棒球体育场" loading="lazy">
       </div>
@@ -1516,7 +2034,12 @@
        data-title="魔塔"
        data-file="魔塔.swf"
        data-w="570"
-       data-h="410">
+       data-h="410"
+       data-category="puzzle"
+       data-bytes="1492982"
+       data-pinyin="mota"
+       data-initials="mt"
+       data-alias="Magic Tower">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%AD%94%E5%A1%94.webp" alt="魔塔" loading="lazy">
       </div>
@@ -1530,7 +2053,12 @@
        data-title="魔塔1.12"
        data-file="魔塔1.12.swf"
        data-w="570"
-       data-h="410">
+       data-h="410"
+       data-category="puzzle"
+       data-bytes="1851965"
+       data-pinyin="mota1.12"
+       data-initials="mt1"
+       data-alias="Magic Tower">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%AD%94%E5%A1%941.12.webp" alt="魔塔1.12" loading="lazy">
       </div>
@@ -1544,7 +2072,12 @@
        data-title="魔塔1.42"
        data-file="魔塔1.42.swf"
        data-w="570"
-       data-h="410">
+       data-h="410"
+       data-category="puzzle"
+       data-bytes="1322902"
+       data-pinyin="mota1.42"
+       data-initials="mt1"
+       data-alias="Magic Tower">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%AD%94%E5%A1%941.42.webp" alt="魔塔1.42" loading="lazy">
       </div>
@@ -1558,7 +2091,12 @@
        data-title="魔域2.0正式版"
        data-file="魔域2.0正式版.swf"
        data-w="580"
-       data-h="500">
+       data-h="500"
+       data-category="rpg"
+       data-bytes="12421569"
+       data-pinyin="moyu2.0zhengshiban"
+       data-initials="my2zsb"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%AD%94%E5%9F%9F2.0%E6%AD%A3%E5%BC%8F%E7%89%88.webp" alt="魔域2.0正式版" loading="lazy">
       </div>
@@ -1572,7 +2110,12 @@
        data-title="魔域2.1"
        data-file="魔域2.1.swf"
        data-w="580"
-       data-h="500">
+       data-h="500"
+       data-category="rpg"
+       data-bytes="12659385"
+       data-pinyin="moyu2.1"
+       data-initials="my2"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%AD%94%E5%9F%9F2.1.webp" alt="魔域2.1" loading="lazy">
       </div>
@@ -1586,7 +2129,12 @@
        data-title="魔域2.2"
        data-file="魔域2.2.swf"
        data-w="580"
-       data-h="500">
+       data-h="500"
+       data-category="rpg"
+       data-bytes="15337065"
+       data-pinyin="moyu2.2"
+       data-initials="my2"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%AD%94%E5%9F%9F2.2.webp" alt="魔域2.2" loading="lazy">
       </div>
@@ -1600,7 +2148,12 @@
        data-title="魔域2.3"
        data-file="魔域2.3.swf"
        data-w="580"
-       data-h="500">
+       data-h="500"
+       data-category="rpg"
+       data-bytes="14077147"
+       data-pinyin="moyu2.3"
+       data-initials="my2"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%AD%94%E5%9F%9F2.3.webp" alt="魔域2.3" loading="lazy">
       </div>
@@ -1614,7 +2167,12 @@
        data-title="魔域2.4"
        data-file="魔域2.4.swf"
        data-w="580"
-       data-h="500">
+       data-h="500"
+       data-category="rpg"
+       data-bytes="14162523"
+       data-pinyin="moyu2.4"
+       data-initials="my2"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%AD%94%E5%9F%9F2.4.webp" alt="魔域2.4" loading="lazy">
       </div>
@@ -1628,7 +2186,12 @@
        data-title="魔域2.4修改版"
        data-file="魔域2.4修改版.swf"
        data-w="580"
-       data-h="500">
+       data-h="500"
+       data-category="rpg"
+       data-bytes="16244905"
+       data-pinyin="moyu2.4xiugaiban"
+       data-initials="my2xgb"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%AD%94%E5%9F%9F2.4%E4%BF%AE%E6%94%B9%E7%89%88.webp" alt="魔域2.4修改版" loading="lazy">
       </div>
@@ -1642,7 +2205,12 @@
        data-title="帕克与巴杰搬箱子"
        data-file="帕克与巴杰搬箱子.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="puzzle"
+       data-bytes="221910"
+       data-pinyin="pakeyubajiebanxiangzi"
+       data-initials="pkybjbxz"
+       data-alias="Parker and Badger">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%B8%95%E5%85%8B%E4%B8%8E%E5%B7%B4%E6%9D%B0%E6%90%AC%E7%AE%B1%E5%AD%90.webp" alt="帕克与巴杰搬箱子" loading="lazy">
       </div>
@@ -1656,7 +2224,12 @@
        data-title="泡泡大冒险"
        data-file="泡泡大冒险.swf"
        data-w="450"
-       data-h="300">
+       data-h="300"
+       data-category="puzzle"
+       data-bytes="219267"
+       data-pinyin="paopaodamaoxian"
+       data-initials="ppdmx"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B3%A1%E6%B3%A1%E5%A4%A7%E5%86%92%E9%99%A9.webp" alt="泡泡大冒险" loading="lazy">
       </div>
@@ -1670,7 +2243,12 @@
        data-title="泡泡坦克1.2"
        data-file="泡泡坦克1.2.swf"
        data-w="500"
-       data-h="400">
+       data-h="400"
+       data-category="shooter"
+       data-bytes="335206"
+       data-pinyin="paopaotanke1.2"
+       data-initials="pptk1"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B3%A1%E6%B3%A1%E5%9D%A6%E5%85%8B1.2.webp" alt="泡泡坦克1.2" loading="lazy">
       </div>
@@ -1684,7 +2262,12 @@
        data-title="泡泡坦克2"
        data-file="泡泡坦克2.swf"
        data-w="500"
-       data-h="400">
+       data-h="400"
+       data-category="shooter"
+       data-bytes="1542297"
+       data-pinyin="paopaotanke2"
+       data-initials="pptk2"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B3%A1%E6%B3%A1%E5%9D%A6%E5%85%8B2.webp" alt="泡泡坦克2" loading="lazy">
       </div>
@@ -1698,7 +2281,12 @@
        data-title="泡泡堂"
        data-file="泡泡堂.swf"
        data-w="400"
-       data-h="385">
+       data-h="385"
+       data-category="casual"
+       data-bytes="1366276"
+       data-pinyin="paopaotang"
+       data-initials="ppt"
+       data-alias="BnB Adventure">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%B3%A1%E6%B3%A1%E5%A0%82.webp" alt="泡泡堂" loading="lazy">
       </div>
@@ -1712,7 +2300,12 @@
        data-title="拳皇Wing0.9"
        data-file="拳皇Wing0.9.swf"
        data-w="660"
-       data-h="485">
+       data-h="485"
+       data-category="action"
+       data-bytes="7394900"
+       data-pinyin="quanhuangWing0.9"
+       data-initials="qhW"
+       data-alias="The King of Fighters,KOF">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%8B%B3%E7%9A%87Wing0.9.webp" alt="拳皇Wing0.9" loading="lazy">
       </div>
@@ -1726,7 +2319,12 @@
        data-title="拳皇Wing1.0"
        data-file="拳皇Wing1.0.swf"
        data-w="660"
-       data-h="485">
+       data-h="485"
+       data-category="action"
+       data-bytes="7722268"
+       data-pinyin="quanhuangWing1.0"
+       data-initials="qhW"
+       data-alias="The King of Fighters,KOF">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%8B%B3%E7%9A%87Wing1.0.webp" alt="拳皇Wing1.0" loading="lazy">
       </div>
@@ -1740,7 +2338,12 @@
        data-title="拳皇Wing1.2"
        data-file="拳皇Wing1.2.swf"
        data-w="660"
-       data-h="485">
+       data-h="485"
+       data-category="action"
+       data-bytes="15315852"
+       data-pinyin="quanhuangWing1.2"
+       data-initials="qhW"
+       data-alias="The King of Fighters,KOF">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%8B%B3%E7%9A%87Wing1.2.webp" alt="拳皇Wing1.2" loading="lazy">
       </div>
@@ -1754,7 +2357,12 @@
        data-title="拳皇Wing1.3"
        data-file="拳皇Wing1.3.swf"
        data-w="660"
-       data-h="485">
+       data-h="485"
+       data-category="action"
+       data-bytes="15663097"
+       data-pinyin="quanhuangWing1.3"
+       data-initials="qhW"
+       data-alias="The King of Fighters,KOF">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%8B%B3%E7%9A%87Wing1.3.webp" alt="拳皇Wing1.3" loading="lazy">
       </div>
@@ -1768,7 +2376,12 @@
        data-title="拳皇Wing1.4"
        data-file="拳皇Wing1.4.swf"
        data-w="660"
-       data-h="485">
+       data-h="485"
+       data-category="action"
+       data-bytes="17324481"
+       data-pinyin="quanhuangWing1.4"
+       data-initials="qhW"
+       data-alias="The King of Fighters,KOF">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%8B%B3%E7%9A%87Wing1.4.webp" alt="拳皇Wing1.4" loading="lazy">
       </div>
@@ -1782,7 +2395,12 @@
        data-title="拳皇Wing1.5"
        data-file="拳皇Wing1.5.swf"
        data-w="660"
-       data-h="485">
+       data-h="485"
+       data-category="action"
+       data-bytes="19980415"
+       data-pinyin="quanhuangWing1.5"
+       data-initials="qhW"
+       data-alias="The King of Fighters,KOF">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%8B%B3%E7%9A%87Wing1.5.webp" alt="拳皇Wing1.5" loading="lazy">
       </div>
@@ -1796,7 +2414,12 @@
        data-title="拳皇Wing1.6"
        data-file="拳皇Wing1.6.swf"
        data-w="660"
-       data-h="485">
+       data-h="485"
+       data-category="action"
+       data-bytes="27800379"
+       data-pinyin="quanhuangWing1.6"
+       data-initials="qhW"
+       data-alias="The King of Fighters,KOF">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%8B%B3%E7%9A%87Wing1.6.webp" alt="拳皇Wing1.6" loading="lazy">
       </div>
@@ -1810,7 +2433,12 @@
        data-title="拳皇Wing1.68"
        data-file="拳皇Wing1.68.swf"
        data-w="660"
-       data-h="485">
+       data-h="485"
+       data-category="action"
+       data-bytes="25677867"
+       data-pinyin="quanhuangWing1.68"
+       data-initials="qhW"
+       data-alias="The King of Fighters,KOF">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%8B%B3%E7%9A%87Wing1.68.webp" alt="拳皇Wing1.68" loading="lazy">
       </div>
@@ -1824,7 +2452,12 @@
        data-title="拳皇Wing1.7"
        data-file="拳皇Wing1.7.swf"
        data-w="660"
-       data-h="485">
+       data-h="485"
+       data-category="action"
+       data-bytes="28232727"
+       data-pinyin="quanhuangWing1.7"
+       data-initials="qhW"
+       data-alias="The King of Fighters,KOF">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%8B%B3%E7%9A%87Wing1.7.webp" alt="拳皇Wing1.7" loading="lazy">
       </div>
@@ -1838,7 +2471,12 @@
        data-title="拳皇Wing1.8"
        data-file="拳皇Wing1.8.swf"
        data-w="660"
-       data-h="485">
+       data-h="485"
+       data-category="action"
+       data-bytes="32352881"
+       data-pinyin="quanhuangWing1.8"
+       data-initials="qhW"
+       data-alias="The King of Fighters,KOF">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%8B%B3%E7%9A%87Wing1.8.webp" alt="拳皇Wing1.8" loading="lazy">
       </div>
@@ -1852,7 +2490,12 @@
        data-title="拳皇wing1.85"
        data-file="拳皇wing1.85.swf"
        data-w="660"
-       data-h="485">
+       data-h="485"
+       data-category="action"
+       data-bytes="36465811"
+       data-pinyin="quanhuangwing1.85"
+       data-initials="qhw"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%8B%B3%E7%9A%87wing1.85.webp" alt="拳皇wing1.85" loading="lazy">
       </div>
@@ -1866,7 +2509,12 @@
        data-title="拳皇Wing1.91"
        data-file="拳皇Wing1.91.swf"
        data-w="660"
-       data-h="485">
+       data-h="485"
+       data-category="action"
+       data-bytes="41317058"
+       data-pinyin="quanhuangWing1.91"
+       data-initials="qhW"
+       data-alias="The King of Fighters,KOF">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%8B%B3%E7%9A%87Wing1.91.webp" alt="拳皇Wing1.91" loading="lazy">
       </div>
@@ -1880,7 +2528,12 @@
        data-title="拳皇WingEx1.0"
        data-file="拳皇WingEx1.0.swf"
        data-w="660"
-       data-h="485">
+       data-h="485"
+       data-category="action"
+       data-bytes="60249798"
+       data-pinyin="quanhuangWingEx1.0"
+       data-initials="qhW"
+       data-alias="The King of Fighters,KOF">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%8B%B3%E7%9A%87WingEx1.0.webp" alt="拳皇WingEx1.0" loading="lazy">
       </div>
@@ -1894,7 +2547,12 @@
        data-title="热血躲避球"
        data-file="热血躲避球.swf"
        data-w="592"
-       data-h="360">
+       data-h="360"
+       data-category="sports"
+       data-bytes="885133"
+       data-pinyin="rexueduobiqiu"
+       data-initials="rxdbq"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E7%83%AD%E8%A1%80%E8%BA%B2%E9%81%BF%E7%90%83.webp" alt="热血躲避球" loading="lazy">
       </div>
@@ -1908,7 +2566,12 @@
        data-title="森林冰火人"
        data-file="森林冰火人.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="puzzle"
+       data-bytes="1855972"
+       data-pinyin="senlinbinghuoren"
+       data-initials="slbhr"
+       data-alias="Fireboy and Watergirl in The Forest Temple">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%A3%AE%E6%9E%97%E5%86%B0%E7%81%AB%E4%BA%BA.webp" alt="森林冰火人" loading="lazy">
       </div>
@@ -1922,7 +2585,12 @@
        data-title="十滴水2"
        data-file="十滴水2.swf"
        data-w="585"
-       data-h="450">
+       data-h="450"
+       data-category="puzzle"
+       data-bytes="451837"
+       data-pinyin="shidishui2"
+       data-initials="sds2"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%8D%81%E6%BB%B4%E6%B0%B42.webp" alt="十滴水2" loading="lazy">
       </div>
@@ -1936,7 +2604,12 @@
        data-title="世界上最难的游戏1"
        data-file="世界上最难的游戏1.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="puzzle"
+       data-bytes="744124"
+       data-pinyin="shijieshangzuinandeyouxi1"
+       data-initials="sjszndyx1"
+       data-alias="World's Hardest Game">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E9%9A%BE%E7%9A%84%E6%B8%B8%E6%88%8F1.webp" alt="世界上最难的游戏1" loading="lazy">
       </div>
@@ -1950,7 +2623,12 @@
        data-title="世界上最难的游戏2"
        data-file="世界上最难的游戏2.swf"
        data-w="700"
-       data-h="500">
+       data-h="500"
+       data-category="puzzle"
+       data-bytes="2377358"
+       data-pinyin="shijieshangzuinandeyouxi2"
+       data-initials="sjszndyx2"
+       data-alias="The World's Hardest Game 2.0">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E9%9A%BE%E7%9A%84%E6%B8%B8%E6%88%8F2.webp" alt="世界上最难的游戏2" loading="lazy">
       </div>
@@ -1964,7 +2642,12 @@
        data-title="世界上最难的游戏3"
        data-file="世界上最难的游戏3.swf"
        data-w="900"
-       data-h="600">
+       data-h="600"
+       data-category="puzzle"
+       data-bytes="4180032"
+       data-pinyin="shijieshangzuinandeyouxi3"
+       data-initials="sjszndyx3"
+       data-alias="World's Hardest Game">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E9%9A%BE%E7%9A%84%E6%B8%B8%E6%88%8F3.webp" alt="世界上最难的游戏3" loading="lazy">
       </div>
@@ -1978,7 +2661,12 @@
        data-title="世界上最难的游戏4"
        data-file="世界上最难的游戏4.swf"
        data-w="800"
-       data-h="600">
+       data-h="600"
+       data-category="puzzle"
+       data-bytes="5442951"
+       data-pinyin="shijieshangzuinandeyouxi4"
+       data-initials="sjszndyx4"
+       data-alias="World's Hardest Game">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E9%9A%BE%E7%9A%84%E6%B8%B8%E6%88%8F4.webp" alt="世界上最难的游戏4" loading="lazy">
       </div>
@@ -1992,7 +2680,12 @@
        data-title="双箭头"
        data-file="双箭头.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="puzzle"
+       data-bytes="2522187"
+       data-pinyin="shuangjiantou"
+       data-initials="sjt"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%8F%8C%E7%AE%AD%E5%A4%B4.webp" alt="双箭头" loading="lazy">
       </div>
@@ -2006,7 +2699,12 @@
        data-title="双猫战士"
        data-file="双猫战士.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="puzzle"
+       data-bytes="581457"
+       data-pinyin="shuangmaozhanshi"
+       data-initials="smzs"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%8F%8C%E7%8C%AB%E6%88%98%E5%A3%AB.webp" alt="双猫战士" loading="lazy">
       </div>
@@ -2020,7 +2718,12 @@
        data-title="双人3D四驱车赛"
        data-file="双人3D四驱车赛.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="racing"
+       data-bytes="7505827"
+       data-pinyin="shuangren3Dsiquchesai"
+       data-initials="sr3sqcs"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%8F%8C%E4%BA%BA3D%E5%9B%9B%E9%A9%B1%E8%BD%A6%E8%B5%9B.webp" alt="双人3D四驱车赛" loading="lazy">
       </div>
@@ -2034,7 +2737,12 @@
        data-title="双人旋转赛车"
        data-file="双人旋转赛车.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="racing"
+       data-bytes="1430488"
+       data-pinyin="shuangrenxuanzhuansaiche"
+       data-initials="srxzsc"
+       data-alias="Flipside">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%8F%8C%E4%BA%BA%E6%97%8B%E8%BD%AC%E8%B5%9B%E8%BD%A6.webp" alt="双人旋转赛车" loading="lazy">
       </div>
@@ -2048,7 +2756,12 @@
        data-title="双刃英雄"
        data-file="双刃英雄.swf"
        data-w="850"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="5441174"
+       data-pinyin="shuangrenyingxiong"
+       data-initials="sryx"
+       data-alias="Double-Edge">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%8F%8C%E5%88%83%E8%8B%B1%E9%9B%84.webp" alt="双刃英雄" loading="lazy">
       </div>
@@ -2062,7 +2775,12 @@
        data-title="双刃英雄之木乃伊来袭中文版"
        data-file="双刃英雄之木乃伊来袭中文版.swf"
        data-w="850"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="9702849"
+       data-pinyin="shuangrenyingxiongzhimunaiyilaixizhongwenban"
+       data-initials="sryxzmnylxzwb"
+       data-alias="Double-Edge">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%8F%8C%E5%88%83%E8%8B%B1%E9%9B%84%E4%B9%8B%E6%9C%A8%E4%B9%83%E4%BC%8A%E6%9D%A5%E8%A2%AD%E4%B8%AD%E6%96%87%E7%89%88.webp" alt="双刃英雄之木乃伊来袭中文版" loading="lazy">
       </div>
@@ -2076,7 +2794,12 @@
        data-title="双刃战士"
        data-file="双刃战士.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="action"
+       data-bytes="3835603"
+       data-pinyin="shuangrenzhanshi"
+       data-initials="srzs"
+       data-alias="Double Edged">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%8F%8C%E5%88%83%E6%88%98%E5%A3%AB.webp" alt="双刃战士" loading="lazy">
       </div>
@@ -2090,7 +2813,12 @@
        data-title="死神VS火影2.6"
        data-file="死神VS火影2.6.swf"
        data-w="600"
-       data-h="400">
+       data-h="400"
+       data-category="action"
+       data-bytes="49539046"
+       data-pinyin="sishenVShuoying2.6"
+       data-initials="ssVhy2"
+       data-alias="Bleach vs Naruto">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%AD%BB%E7%A5%9EVS%E7%81%AB%E5%BD%B12.6.webp" alt="死神VS火影2.6" loading="lazy">
       </div>
@@ -2104,7 +2832,12 @@
        data-title="死神VS火影3.01"
        data-file="死神VS火影3.01.swf"
        data-w="800"
-       data-h="600">
+       data-h="600"
+       data-category="action"
+       data-bytes="80663752"
+       data-pinyin="sishenVShuoying3.01"
+       data-initials="ssVhy3"
+       data-alias="Bleach vs Naruto">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%AD%BB%E7%A5%9EVS%E7%81%AB%E5%BD%B13.01.webp" alt="死神VS火影3.01" loading="lazy">
       </div>
@@ -2118,7 +2851,12 @@
        data-title="送小羊回家1"
        data-file="送小羊回家1.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="puzzle"
+       data-bytes="4278849"
+       data-pinyin="songxiaoyanghuijia1"
+       data-initials="sxyhj1"
+       data-alias="Home Sheep Home">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%80%81%E5%B0%8F%E7%BE%8A%E5%9B%9E%E5%AE%B61.webp" alt="送小羊回家1" loading="lazy">
       </div>
@@ -2132,7 +2870,12 @@
        data-title="送小羊回家2"
        data-file="送小羊回家2.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="puzzle"
+       data-bytes="11168428"
+       data-pinyin="songxiaoyanghuijia2"
+       data-initials="sxyhj2"
+       data-alias="Home Sheep Home">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%80%81%E5%B0%8F%E7%BE%8A%E5%9B%9E%E5%AE%B62.webp" alt="送小羊回家2" loading="lazy">
       </div>
@@ -2146,7 +2889,12 @@
        data-title="送小羊回家3"
        data-file="送小羊回家3.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="puzzle"
+       data-bytes="3897410"
+       data-pinyin="songxiaoyanghuijia3"
+       data-initials="sxyhj3"
+       data-alias="Home Sheep Home">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%80%81%E5%B0%8F%E7%BE%8A%E5%9B%9E%E5%AE%B63.webp" alt="送小羊回家3" loading="lazy">
       </div>
@@ -2160,7 +2908,12 @@
        data-title="头文字D"
        data-file="头文字D.swf"
        data-w="400"
-       data-h="300">
+       data-h="300"
+       data-category="racing"
+       data-bytes="1962690"
+       data-pinyin="touwenziD"
+       data-initials="twzD"
+       data-alias="Drift Battle">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%A4%B4%E6%96%87%E5%AD%97D.webp" alt="头文字D" loading="lazy">
       </div>
@@ -2174,7 +2927,12 @@
        data-title="无敌流浪汉1"
        data-file="无敌流浪汉1.swf"
        data-w="600"
-       data-h="450">
+       data-h="450"
+       data-category="action"
+       data-bytes="4960075"
+       data-pinyin="wudiliulanghan1"
+       data-initials="wdllh1"
+       data-alias="Hobo">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%97%A0%E6%95%8C%E6%B5%81%E6%B5%AA%E6%B1%891.webp" alt="无敌流浪汉1" loading="lazy">
       </div>
@@ -2188,7 +2946,12 @@
        data-title="无敌流浪汉3"
        data-file="无敌流浪汉3.swf"
        data-w="600"
-       data-h="450">
+       data-h="450"
+       data-category="action"
+       data-bytes="5694921"
+       data-pinyin="wudiliulanghan3"
+       data-initials="wdllh3"
+       data-alias="Hobo">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%97%A0%E6%95%8C%E6%B5%81%E6%B5%AA%E6%B1%893.webp" alt="无敌流浪汉3" loading="lazy">
       </div>
@@ -2202,7 +2965,12 @@
        data-title="无敌流浪汉4"
        data-file="无敌流浪汉4.swf"
        data-w="600"
-       data-h="450">
+       data-h="450"
+       data-category="action"
+       data-bytes="11991165"
+       data-pinyin="wudiliulanghan4"
+       data-initials="wdllh4"
+       data-alias="Hobo">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%97%A0%E6%95%8C%E6%B5%81%E6%B5%AA%E6%B1%894.webp" alt="无敌流浪汉4" loading="lazy">
       </div>
@@ -2216,7 +2984,12 @@
        data-title="无敌流浪汉5"
        data-file="无敌流浪汉5.swf"
        data-w="600"
-       data-h="450">
+       data-h="450"
+       data-category="action"
+       data-bytes="9040414"
+       data-pinyin="wudiliulanghan5"
+       data-initials="wdllh5"
+       data-alias="Hobo">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%97%A0%E6%95%8C%E6%B5%81%E6%B5%AA%E6%B1%895.webp" alt="无敌流浪汉5" loading="lazy">
       </div>
@@ -2230,7 +3003,12 @@
        data-title="无敌流浪汉7"
        data-file="无敌流浪汉7.swf"
        data-w="600"
-       data-h="450">
+       data-h="450"
+       data-category="action"
+       data-bytes="7176779"
+       data-pinyin="wudiliulanghan7"
+       data-initials="wdllh7"
+       data-alias="Hobo">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%97%A0%E6%95%8C%E6%B5%81%E6%B5%AA%E6%B1%897.webp" alt="无敌流浪汉7" loading="lazy">
       </div>
@@ -2244,7 +3022,12 @@
        data-title="武林外传修正版"
        data-file="武林外传修正版.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="rpg"
+       data-bytes="2637010"
+       data-pinyin="wulinwaizhuanxiuzhengban"
+       data-initials="wlwzxzb"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%AD%A6%E6%9E%97%E5%A4%96%E4%BC%A0%E4%BF%AE%E6%AD%A3%E7%89%88.webp" alt="武林外传修正版" loading="lazy">
       </div>
@@ -2258,7 +3041,12 @@
        data-title="武林外传之同福奇缘"
        data-file="武林外传之同福奇缘.swf"
        data-w="800"
-       data-h="600">
+       data-h="600"
+       data-category="rpg"
+       data-bytes="2796269"
+       data-pinyin="wulinwaizhuanzhitongfuqiyuan"
+       data-initials="wlwzztfqy"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%AD%A6%E6%9E%97%E5%A4%96%E4%BC%A0%E4%B9%8B%E5%90%8C%E7%A6%8F%E5%A5%87%E7%BC%98.webp" alt="武林外传之同福奇缘" loading="lazy">
       </div>
@@ -2267,12 +3055,36 @@
         <span class="games-size">2.7 MB</span>
       </div>
     </a>
+    <a class="games-card" href="javascript:void(0)" title="西部赌场"
+       data-id="西部赌场"
+       data-title="西部赌场"
+       data-file="西部赌场.swf"
+       data-w="550"
+       data-h="400"
+       data-category="puzzle"
+       data-bytes="270230"
+       data-pinyin="xibuduchang"
+       data-initials="xbdc"
+       data-alias="">
+      <div class="games-cover" style="background: #f4f6fa">
+        <img src="/games/swf/%E8%A5%BF%E9%83%A8%E8%B5%8C%E5%9C%BA.webp" alt="西部赌场" loading="lazy">
+      </div>
+      <div class="games-meta">
+        <span class="games-name">西部赌场</span>
+        <span class="games-size">263.9 KB</span>
+      </div>
+    </a>
     <a class="games-card" href="javascript:void(0)" title="西部怪老头"
        data-id="西部怪老头"
        data-title="西部怪老头"
        data-file="西部怪老头.swf"
        data-w="400"
-       data-h="300">
+       data-h="300"
+       data-category="casual"
+       data-bytes="184718"
+       data-pinyin="xibuguailaotou"
+       data-initials="xbglt"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E8%A5%BF%E9%83%A8%E6%80%AA%E8%80%81%E5%A4%B4.webp" alt="西部怪老头" loading="lazy">
       </div>
@@ -2286,7 +3098,12 @@
        data-title="小小冒险岛3"
        data-file="小小冒险岛3.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="2274499"
+       data-pinyin="xiaoxiaomaoxiandao3"
+       data-initials="xxmxd3"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%B0%8F%E5%B0%8F%E5%86%92%E9%99%A9%E5%B2%9B3.webp" alt="小小冒险岛3" loading="lazy">
       </div>
@@ -2300,7 +3117,12 @@
        data-title="小小冒险岛4"
        data-file="小小冒险岛4.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="10942639"
+       data-pinyin="xiaoxiaomaoxiandao4"
+       data-initials="xxmxd4"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%B0%8F%E5%B0%8F%E5%86%92%E9%99%A9%E5%B2%9B4.webp" alt="小小冒险岛4" loading="lazy">
       </div>
@@ -2314,7 +3136,12 @@
        data-title="小小冒险岛5"
        data-file="小小冒险岛5.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="8556363"
+       data-pinyin="xiaoxiaomaoxiandao5"
+       data-initials="xxmxd5"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%B0%8F%E5%B0%8F%E5%86%92%E9%99%A9%E5%B2%9B5.webp" alt="小小冒险岛5" loading="lazy">
       </div>
@@ -2328,7 +3155,12 @@
        data-title="小小冒险岛6"
        data-file="小小冒险岛6.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="rpg"
+       data-bytes="13216128"
+       data-pinyin="xiaoxiaomaoxiandao6"
+       data-initials="xxmxd6"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%B0%8F%E5%B0%8F%E5%86%92%E9%99%A9%E5%B2%9B6.webp" alt="小小冒险岛6" loading="lazy">
       </div>
@@ -2342,7 +3174,12 @@
        data-title="新上海麻将"
        data-file="新上海麻将.swf"
        data-w="636"
-       data-h="475">
+       data-h="475"
+       data-category="puzzle"
+       data-bytes="139968"
+       data-pinyin="xinshanghaimajiang"
+       data-initials="xshmj"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%96%B0%E4%B8%8A%E6%B5%B7%E9%BA%BB%E5%B0%86.webp" alt="新上海麻将" loading="lazy">
       </div>
@@ -2356,7 +3193,12 @@
        data-title="炎龙传说0.9中文版"
        data-file="炎龙传说0.9中文版.swf"
        data-w="576"
-       data-h="384">
+       data-h="384"
+       data-category="rpg"
+       data-bytes="4967074"
+       data-pinyin="yanlongchuanshuo0.9zhongwenban"
+       data-initials="ylcs0zwb"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E7%82%8E%E9%BE%99%E4%BC%A0%E8%AF%B40.9%E4%B8%AD%E6%96%87%E7%89%88.webp" alt="炎龙传说0.9中文版" loading="lazy">
       </div>
@@ -2370,7 +3212,12 @@
        data-title="炎龙传说2：二度冲击"
        data-file="炎龙传说2：二度冲击.swf"
        data-w="576"
-       data-h="384">
+       data-h="384"
+       data-category="rpg"
+       data-bytes="8753329"
+       data-pinyin="yanlongchuanshuo2：erduchongji"
+       data-initials="ylcs2edcj"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E7%82%8E%E9%BE%99%E4%BC%A0%E8%AF%B42%EF%BC%9A%E4%BA%8C%E5%BA%A6%E5%86%B2%E5%87%BB.webp" alt="炎龙传说2：二度冲击" loading="lazy">
       </div>
@@ -2384,7 +3231,12 @@
        data-title="炎龙传说2：三度冲击"
        data-file="炎龙传说2：三度冲击.swf"
        data-w="576"
-       data-h="384">
+       data-h="384"
+       data-category="rpg"
+       data-bytes="14939458"
+       data-pinyin="yanlongchuanshuo2：sanduchongji"
+       data-initials="ylcs2sdcj"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E7%82%8E%E9%BE%99%E4%BC%A0%E8%AF%B42%EF%BC%9A%E4%B8%89%E5%BA%A6%E5%86%B2%E5%87%BB.webp" alt="炎龙传说2：三度冲击" loading="lazy">
       </div>
@@ -2398,7 +3250,12 @@
        data-title="炎龙传说2：双龙"
        data-file="炎龙传说2：双龙.swf"
        data-w="576"
-       data-h="384">
+       data-h="384"
+       data-category="rpg"
+       data-bytes="7239931"
+       data-pinyin="yanlongchuanshuo2：shuanglong"
+       data-initials="ylcs2sl"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E7%82%8E%E9%BE%99%E4%BC%A0%E8%AF%B42%EF%BC%9A%E5%8F%8C%E9%BE%99.webp" alt="炎龙传说2：双龙" loading="lazy">
       </div>
@@ -2412,7 +3269,12 @@
        data-title="炎龙传说3：炽凤"
        data-file="炎龙传说3：炽凤.swf"
        data-w="576"
-       data-h="384">
+       data-h="384"
+       data-category="rpg"
+       data-bytes="19461820"
+       data-pinyin="yanlongchuanshuo3：chifeng"
+       data-initials="ylcs3cf"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E7%82%8E%E9%BE%99%E4%BC%A0%E8%AF%B43%EF%BC%9A%E7%82%BD%E5%87%A4.webp" alt="炎龙传说3：炽凤" loading="lazy">
       </div>
@@ -2426,7 +3288,12 @@
        data-title="炎龙传说3：双燕"
        data-file="炎龙传说3：双燕.swf"
        data-w="640"
-       data-h="448">
+       data-h="448"
+       data-category="rpg"
+       data-bytes="22899179"
+       data-pinyin="yanlongchuanshuo3：shuangyan"
+       data-initials="ylcs3sy"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E7%82%8E%E9%BE%99%E4%BC%A0%E8%AF%B43%EF%BC%9A%E5%8F%8C%E7%87%95.webp" alt="炎龙传说3：双燕" loading="lazy">
       </div>
@@ -2440,7 +3307,12 @@
        data-title="羊羊连连看"
        data-file="羊羊连连看.swf"
        data-w="640"
-       data-h="530">
+       data-h="530"
+       data-category="puzzle"
+       data-bytes="1459986"
+       data-pinyin="yangyanglianliankan"
+       data-initials="yyllk"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E7%BE%8A%E7%BE%8A%E8%BF%9E%E8%BF%9E%E7%9C%8B.webp" alt="羊羊连连看" loading="lazy">
       </div>
@@ -2454,7 +3326,12 @@
        data-title="野牛复仇记"
        data-file="野牛复仇记.swf"
        data-w="720"
-       data-h="480">
+       data-h="480"
+       data-category="casual"
+       data-bytes="8957793"
+       data-pinyin="yeniufuchouji"
+       data-initials="ynfcj"
+       data-alias="Burrito Bison: Launcha Libre">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%87%8E%E7%89%9B%E5%A4%8D%E4%BB%87%E8%AE%B0.webp" alt="野牛复仇记" loading="lazy">
       </div>
@@ -2463,12 +3340,36 @@
         <span class="games-size">8.5 MB</span>
       </div>
     </a>
+    <a class="games-card" href="javascript:void(0)" title="野外飞靶"
+       data-id="野外飞靶"
+       data-title="野外飞靶"
+       data-file="野外飞靶.swf"
+       data-w="550"
+       data-h="440"
+       data-category="shooter"
+       data-bytes="360186"
+       data-pinyin="yewaifeiba"
+       data-initials="ywfb"
+       data-alias="">
+      <div class="games-cover" style="background: #f4f6fa">
+        <img src="/games/swf/%E9%87%8E%E5%A4%96%E9%A3%9E%E9%9D%B6.webp" alt="野外飞靶" loading="lazy">
+      </div>
+      <div class="games-meta">
+        <span class="games-name">野外飞靶</span>
+        <span class="games-size">351.7 KB</span>
+      </div>
+    </a>
     <a class="games-card" href="javascript:void(0)" title="一起站起来"
        data-id="一起站起来"
        data-title="一起站起来"
        data-file="一起站起来.swf"
        data-w="540"
-       data-h="400">
+       data-h="400"
+       data-category="puzzle"
+       data-bytes="86267"
+       data-pinyin="yiqizhanqilai"
+       data-initials="yqzql"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E4%B8%80%E8%B5%B7%E7%AB%99%E8%B5%B7%E6%9D%A5.webp" alt="一起站起来" loading="lazy">
       </div>
@@ -2482,7 +3383,12 @@
        data-title="印加图腾"
        data-file="印加图腾.swf"
        data-w="600"
-       data-h="600">
+       data-h="600"
+       data-category="puzzle"
+       data-bytes="2412028"
+       data-pinyin="yinjiatuteng"
+       data-initials="yjtt"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E5%8D%B0%E5%8A%A0%E5%9B%BE%E8%85%BE.webp" alt="印加图腾" loading="lazy">
       </div>
@@ -2496,7 +3402,12 @@
        data-title="战车撞僵尸1.5无敌版"
        data-file="战车撞僵尸1.5无敌版.swf"
        data-w="700"
-       data-h="500">
+       data-h="500"
+       data-category="racing"
+       data-bytes="3928210"
+       data-pinyin="zhanchezhuangjiangshi1.5wudiban"
+       data-initials="zczjs1wdb"
+       data-alias="Earn to Die">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%88%98%E8%BD%A6%E6%92%9E%E5%83%B5%E5%B0%B81.5%E6%97%A0%E6%95%8C%E7%89%88.webp" alt="战车撞僵尸1.5无敌版" loading="lazy">
       </div>
@@ -2510,7 +3421,12 @@
        data-title="战车撞僵尸2012升级版"
        data-file="战车撞僵尸2012升级版.swf"
        data-w="750"
-       data-h="500">
+       data-h="500"
+       data-category="racing"
+       data-bytes="6013889"
+       data-pinyin="zhanchezhuangjiangshi2012shengjiban"
+       data-initials="zczjs2sjb"
+       data-alias="Earn to Die">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%88%98%E8%BD%A6%E6%92%9E%E5%83%B5%E5%B0%B82012%E5%8D%87%E7%BA%A7%E7%89%88.webp" alt="战车撞僵尸2012升级版" loading="lazy">
       </div>
@@ -2524,7 +3440,12 @@
        data-title="战车撞僵尸2加强版"
        data-file="战车撞僵尸2加强版.swf"
        data-w="750"
-       data-h="500">
+       data-h="500"
+       data-category="racing"
+       data-bytes="7418303"
+       data-pinyin="zhanchezhuangjiangshi2jiaqiangban"
+       data-initials="zczjs2jqb"
+       data-alias="Earn to Die 2">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%88%98%E8%BD%A6%E6%92%9E%E5%83%B5%E5%B0%B82%E5%8A%A0%E5%BC%BA%E7%89%88.webp" alt="战车撞僵尸2加强版" loading="lazy">
       </div>
@@ -2538,7 +3459,12 @@
        data-title="战地1944中文版"
        data-file="战地1944中文版.swf"
        data-w="800"
-       data-h="500">
+       data-h="500"
+       data-category="strategy"
+       data-bytes="36169466"
+       data-pinyin="zhandi1944zhongwenban"
+       data-initials="zd1zwb"
+       data-alias="Battlefield 1944">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E6%88%98%E5%9C%B01944%E4%B8%AD%E6%96%87%E7%89%88.webp" alt="战地1944中文版" loading="lazy">
       </div>
@@ -2547,12 +3473,36 @@
         <span class="games-size">34.5 MB</span>
       </div>
     </a>
+    <a class="games-card" href="javascript:void(0)" title="障碍赛马"
+       data-id="障碍赛马"
+       data-title="障碍赛马"
+       data-file="障碍赛马.swf"
+       data-w="500"
+       data-h="400"
+       data-category="sports"
+       data-bytes="388994"
+       data-pinyin="zhangaisaima"
+       data-initials="zasm"
+       data-alias="">
+      <div class="games-cover" style="background: #f4f6fa">
+        <img src="/games/swf/%E9%9A%9C%E7%A2%8D%E8%B5%9B%E9%A9%AC.webp" alt="障碍赛马" loading="lazy">
+      </div>
+      <div class="games-meta">
+        <span class="games-name">障碍赛马</span>
+        <span class="games-size">379.9 KB</span>
+      </div>
+    </a>
     <a class="games-card" href="javascript:void(0)" title="蜘蛛纸牌"
        data-id="蜘蛛纸牌"
        data-title="蜘蛛纸牌"
        data-file="蜘蛛纸牌.swf"
        data-w="680"
-       data-h="480">
+       data-h="480"
+       data-category="puzzle"
+       data-bytes="168888"
+       data-pinyin="zhizhuzhipai"
+       data-initials="zzzp"
+       data-alias="Spider Solitaire">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E8%9C%98%E8%9B%9B%E7%BA%B8%E7%89%8C.webp" alt="蜘蛛纸牌" loading="lazy">
       </div>
@@ -2566,7 +3516,12 @@
        data-title="醉鬼酒吧"
        data-file="醉鬼酒吧.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="casual"
+       data-bytes="426783"
+       data-pinyin="zuiguijiuba"
+       data-initials="zgjb"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/%E9%86%89%E9%AC%BC%E9%85%92%E5%90%A7.webp" alt="醉鬼酒吧" loading="lazy">
       </div>
@@ -2580,7 +3535,12 @@
        data-title="FC坦克大战2005"
        data-file="FC坦克大战2005.swf"
        data-w="520"
-       data-h="450">
+       data-h="450"
+       data-category="shooter"
+       data-bytes="87884"
+       data-pinyin="FCtankedazhan2005"
+       data-initials="Ftkdz2"
+       data-alias="Battle City">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/FC%E5%9D%A6%E5%85%8B%E5%A4%A7%E6%88%982005.webp" alt="FC坦克大战2005" loading="lazy">
       </div>
@@ -2589,26 +3549,17 @@
         <span class="games-size">85.8 KB</span>
       </div>
     </a>
-    <a class="games-card" href="javascript:void(0)" title="MapleStory"
-       data-id="MapleStory"
-       data-title="MapleStory"
-       data-file="MapleStory.swf"
-       data-w="560"
-       data-h="490">
-      <div class="games-cover" style="background: #f4f6fa">
-        <img src="/games/swf/MapleStory.webp" alt="MapleStory" loading="lazy">
-      </div>
-      <div class="games-meta">
-        <span class="games-name">MapleStory</span>
-        <span class="games-size">704.7 KB</span>
-      </div>
-    </a>
     <a class="games-card" href="javascript:void(0)" title="Q版泡泡堂"
        data-id="Q版泡泡堂"
        data-title="Q版泡泡堂"
        data-file="Q版泡泡堂.swf"
        data-w="550"
-       data-h="400">
+       data-h="400"
+       data-category="casual"
+       data-bytes="2167226"
+       data-pinyin="Qbanpaopaotang"
+       data-initials="Qbppt"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/Q%E7%89%88%E6%B3%A1%E6%B3%A1%E5%A0%82.webp" alt="Q版泡泡堂" loading="lazy">
       </div>
@@ -2622,7 +3573,12 @@
        data-title="Q版泡泡堂2"
        data-file="Q版泡泡堂2.swf"
        data-w="600"
-       data-h="450">
+       data-h="450"
+       data-category="casual"
+       data-bytes="5160551"
+       data-pinyin="Qbanpaopaotang2"
+       data-initials="Qbppt2"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/Q%E7%89%88%E6%B3%A1%E6%B3%A1%E5%A0%822.webp" alt="Q版泡泡堂2" loading="lazy">
       </div>
@@ -2636,7 +3592,12 @@
        data-title="Q版泡泡堂3"
        data-file="Q版泡泡堂3.swf"
        data-w="600"
-       data-h="450">
+       data-h="450"
+       data-category="casual"
+       data-bytes="5839699"
+       data-pinyin="Qbanpaopaotang3"
+       data-initials="Qbppt3"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/Q%E7%89%88%E6%B3%A1%E6%B3%A1%E5%A0%823.webp" alt="Q版泡泡堂3" loading="lazy">
       </div>
@@ -2650,7 +3611,12 @@
        data-title="Q版泡泡堂4"
        data-file="Q版泡泡堂4.swf"
        data-w="700"
-       data-h="510">
+       data-h="510"
+       data-category="casual"
+       data-bytes="4853729"
+       data-pinyin="Qbanpaopaotang4"
+       data-initials="Qbppt4"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/Q%E7%89%88%E6%B3%A1%E6%B3%A1%E5%A0%824.webp" alt="Q版泡泡堂4" loading="lazy">
       </div>
@@ -2664,7 +3630,12 @@
        data-title="Q版泡泡堂5"
        data-file="Q版泡泡堂5.swf"
        data-w="700"
-       data-h="510">
+       data-h="510"
+       data-category="casual"
+       data-bytes="8217149"
+       data-pinyin="Qbanpaopaotang5"
+       data-initials="Qbppt5"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/Q%E7%89%88%E6%B3%A1%E6%B3%A1%E5%A0%825.webp" alt="Q版泡泡堂5" loading="lazy">
       </div>
@@ -2678,7 +3649,12 @@
        data-title="Q版泡泡堂6"
        data-file="Q版泡泡堂6.swf"
        data-w="700"
-       data-h="510">
+       data-h="510"
+       data-category="casual"
+       data-bytes="8523790"
+       data-pinyin="Qbanpaopaotang6"
+       data-initials="Qbppt6"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/Q%E7%89%88%E6%B3%A1%E6%B3%A1%E5%A0%826.webp" alt="Q版泡泡堂6" loading="lazy">
       </div>
@@ -2692,7 +3668,12 @@
        data-title="Q版泡泡堂7"
        data-file="Q版泡泡堂7.swf"
        data-w="700"
-       data-h="510">
+       data-h="510"
+       data-category="casual"
+       data-bytes="8740427"
+       data-pinyin="Qbanpaopaotang7"
+       data-initials="Qbppt7"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/Q%E7%89%88%E6%B3%A1%E6%B3%A1%E5%A0%827.webp" alt="Q版泡泡堂7" loading="lazy">
       </div>
@@ -2706,7 +3687,12 @@
        data-title="QQ宠物：宠爱森林"
        data-file="QQ宠物：宠爱森林.swf"
        data-w="760"
-       data-h="420">
+       data-h="420"
+       data-category="casual"
+       data-bytes="1044839"
+       data-pinyin="QQchongwu：chongaisenlin"
+       data-initials="Qcw：casl"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9A%E5%AE%A0%E7%88%B1%E6%A3%AE%E6%9E%97.webp" alt="QQ宠物：宠爱森林" loading="lazy">
       </div>
@@ -2720,7 +3706,12 @@
        data-title="QQ宠物：地下城与勇士"
        data-file="QQ宠物：地下城与勇士.swf"
        data-w="760"
-       data-h="420">
+       data-h="420"
+       data-category="rpg"
+       data-bytes="2689767"
+       data-pinyin="QQchongwu：dixiachengyuyongshi"
+       data-initials="Qcw：dxcyys"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9A%E5%9C%B0%E4%B8%8B%E5%9F%8E%E4%B8%8E%E5%8B%87%E5%A3%AB.webp" alt="QQ宠物：地下城与勇士" loading="lazy">
       </div>
@@ -2734,7 +3725,12 @@
        data-title="QQ宠物：端盘子"
        data-file="QQ宠物：端盘子.swf"
        data-w="800"
-       data-h="600">
+       data-h="600"
+       data-category="casual"
+       data-bytes="1046196"
+       data-pinyin="QQchongwu：duanpanzi"
+       data-initials="Qcw：dpz"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9A%E7%AB%AF%E7%9B%98%E5%AD%90.webp" alt="QQ宠物：端盘子" loading="lazy">
       </div>
@@ -2748,7 +3744,12 @@
        data-title="QQ宠物：高空清洁员"
        data-file="QQ宠物：高空清洁员.swf"
        data-w="800"
-       data-h="600">
+       data-h="600"
+       data-category="casual"
+       data-bytes="784069"
+       data-pinyin="QQchongwu：gaokongqingjieyuan"
+       data-initials="Qcw：gkqjy"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9A%E9%AB%98%E7%A9%BA%E6%B8%85%E6%B4%81%E5%91%98.webp" alt="QQ宠物：高空清洁员" loading="lazy">
       </div>
@@ -2762,7 +3763,12 @@
        data-title="QQ宠物：好好学习"
        data-file="QQ宠物：好好学习.swf"
        data-w="800"
-       data-h="600">
+       data-h="600"
+       data-category="casual"
+       data-bytes="3018189"
+       data-pinyin="QQchongwu：haohaoxuexi"
+       data-initials="Qcw：hhxx"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9A%E5%A5%BD%E5%A5%BD%E5%AD%A6%E4%B9%A0.webp" alt="QQ宠物：好好学习" loading="lazy">
       </div>
@@ -2776,7 +3782,12 @@
        data-title="QQ宠物：煎饼摊"
        data-file="QQ宠物：煎饼摊.swf"
        data-w="800"
-       data-h="600">
+       data-h="600"
+       data-category="casual"
+       data-bytes="433189"
+       data-pinyin="QQchongwu：jianbingtan"
+       data-initials="Qcw：jbt"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9A%E7%85%8E%E9%A5%BC%E6%91%8A.webp" alt="QQ宠物：煎饼摊" loading="lazy">
       </div>
@@ -2790,7 +3801,12 @@
        data-title="QQ宠物：满天星"
        data-file="QQ宠物：满天星.swf"
        data-w="500"
-       data-h="400">
+       data-h="400"
+       data-category="casual"
+       data-bytes="1700168"
+       data-pinyin="QQchongwu：mantianxing"
+       data-initials="Qcw：mtx"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9A%E6%BB%A1%E5%A4%A9%E6%98%9F.webp" alt="QQ宠物：满天星" loading="lazy">
       </div>
@@ -2804,7 +3820,12 @@
        data-title="QQ宠物：企鹅搭积木"
        data-file="QQ宠物：企鹅搭积木.swf"
        data-w="800"
-       data-h="600">
+       data-h="600"
+       data-category="casual"
+       data-bytes="924672"
+       data-pinyin="QQchongwu：qiedajimu"
+       data-initials="Qcw：qedjm"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9A%E4%BC%81%E9%B9%85%E6%90%AD%E7%A7%AF%E6%9C%A8.webp" alt="QQ宠物：企鹅搭积木" loading="lazy">
       </div>
@@ -2818,7 +3839,12 @@
        data-title="QQ宠物：企鹅的挑战"
        data-file="QQ宠物：企鹅的挑战.swf"
        data-w="800"
-       data-h="600">
+       data-h="600"
+       data-category="casual"
+       data-bytes="1592613"
+       data-pinyin="QQchongwu：qiedetiaozhan"
+       data-initials="Qcw：qedtz"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9A%E4%BC%81%E9%B9%85%E7%9A%84%E6%8C%91%E6%88%98.webp" alt="QQ宠物：企鹅的挑战" loading="lazy">
       </div>
@@ -2832,7 +3858,12 @@
        data-title="QQ宠物：企鹅玩具店"
        data-file="QQ宠物：企鹅玩具店.swf"
        data-w="800"
-       data-h="600">
+       data-h="600"
+       data-category="casual"
+       data-bytes="2412608"
+       data-pinyin="QQchongwu：qiewanjudian"
+       data-initials="Qcw：qewjd"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9A%E4%BC%81%E9%B9%85%E7%8E%A9%E5%85%B7%E5%BA%97.webp" alt="QQ宠物：企鹅玩具店" loading="lazy">
       </div>
@@ -2846,7 +3877,12 @@
        data-title="QQ宠物：狩猎场"
        data-file="QQ宠物：狩猎场.swf"
        data-w="760"
-       data-h="420">
+       data-h="420"
+       data-category="shooter"
+       data-bytes="780224"
+       data-pinyin="QQchongwu：shouliechang"
+       data-initials="Qcw：slc"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9A%E7%8B%A9%E7%8C%8E%E5%9C%BA.webp" alt="QQ宠物：狩猎场" loading="lazy">
       </div>
@@ -2860,7 +3896,12 @@
        data-title="QQ宠物：挖矿"
        data-file="QQ宠物：挖矿.swf"
        data-w="760"
-       data-h="420">
+       data-h="420"
+       data-category="casual"
+       data-bytes="1805969"
+       data-pinyin="QQchongwu：wakuang"
+       data-initials="Qcw：wk"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9A%E6%8C%96%E7%9F%BF.webp" alt="QQ宠物：挖矿" loading="lazy">
       </div>
@@ -2874,7 +3915,12 @@
        data-title="QQ宠物：抓喜鹊"
        data-file="QQ宠物：抓喜鹊.swf"
        data-w="800"
-       data-h="600">
+       data-h="600"
+       data-category="casual"
+       data-bytes="797281"
+       data-pinyin="QQchongwu：zhuaxique"
+       data-initials="Qcw：zxq"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9A%E6%8A%93%E5%96%9C%E9%B9%8A.webp" alt="QQ宠物：抓喜鹊" loading="lazy">
       </div>
@@ -2888,7 +3934,12 @@
        data-title="QQ宠物：捉鱼"
        data-file="QQ宠物：捉鱼.swf"
        data-w="400"
-       data-h="300">
+       data-h="300"
+       data-category="casual"
+       data-bytes="701932"
+       data-pinyin="QQchongwu：zhuoyu"
+       data-initials="Qcw：zy"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9A%E6%8D%89%E9%B1%BC.webp" alt="QQ宠物：捉鱼" loading="lazy">
       </div>
@@ -2902,7 +3953,12 @@
        data-title="QQ宠物：Q宠连连看"
        data-file="QQ宠物：Q宠连连看.swf"
        data-w="640"
-       data-h="480">
+       data-h="480"
+       data-category="puzzle"
+       data-bytes="683813"
+       data-pinyin="QQchongwu：Qchonglianliankan"
+       data-initials="Qcw：cllk"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9AQ%E5%AE%A0%E8%BF%9E%E8%BF%9E%E7%9C%8B.webp" alt="QQ宠物：Q宠连连看" loading="lazy">
       </div>
@@ -2916,7 +3972,12 @@
        data-title="QQ宠物：Q宠玩具对对碰"
        data-file="QQ宠物：Q宠玩具对对碰.swf"
        data-w="632"
-       data-h="472">
+       data-h="472"
+       data-category="puzzle"
+       data-bytes="192430"
+       data-pinyin="QQchongwu：Qchongwanjuduiduipeng"
+       data-initials="Qcw：cwjddp"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E5%AE%A0%E7%89%A9%EF%BC%9AQ%E5%AE%A0%E7%8E%A9%E5%85%B7%E5%AF%B9%E5%AF%B9%E7%A2%B0.webp" alt="QQ宠物：Q宠玩具对对碰" loading="lazy">
       </div>
@@ -2930,7 +3991,12 @@
        data-title="QQ连连看"
        data-file="QQ连连看.swf"
        data-w="800"
-       data-h="600">
+       data-h="600"
+       data-category="puzzle"
+       data-bytes="583169"
+       data-pinyin="QQlianliankan"
+       data-initials="Qllk"
+       data-alias="">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/QQ%E8%BF%9E%E8%BF%9E%E7%9C%8B.webp" alt="QQ连连看" loading="lazy">
       </div>
@@ -2944,7 +4010,12 @@
        data-title="XEVOZ变种战士"
        data-file="XEVOZ变种战士.swf"
        data-w="432"
-       data-h="330">
+       data-h="330"
+       data-category="action"
+       data-bytes="837159"
+       data-pinyin="XEVOZbianzhongzhanshi"
+       data-initials="Xbzzs"
+       data-alias="Xevos Showdown">
       <div class="games-cover" style="background: #f4f6fa">
         <img src="/games/swf/XEVOZ%E5%8F%98%E7%A7%8D%E6%88%98%E5%A3%AB.webp" alt="XEVOZ变种战士" loading="lazy">
       </div>
