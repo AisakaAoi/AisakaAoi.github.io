@@ -21,6 +21,9 @@
   var nameEl = document.getElementById('games-player-name');
   var sizeSel = document.getElementById('games-size');
   var catBar = document.getElementById('games-cats');
+  var devBar = document.getElementById('games-devs');
+  var devList = document.getElementById('games-devs-list');
+  var devToggle = document.getElementById('games-devs-toggle');
   var i18nBefore = page.getAttribute('data-i18n-before');
   var i18nAfter = page.getAttribute('data-i18n-after');
   var i18nEmpty = page.getAttribute('data-i18n-empty') || '没有匹配的游戏';
@@ -36,11 +39,17 @@
 
   // 多元化筛选：游戏名 / 类型 / 拼音 / 首字母 / 英文别名 / 文件大小
   var activeCat = 'all';
+  var activeDev = 'all';
   var sizeRange = 'all';
 
   function cardMatches(card, q) {
     // 类型标签（点击选中）
     if (activeCat !== 'all' && card.getAttribute('data-category') !== activeCat) return false;
+    // 厂商标签（点击选中）
+    if (activeDev !== 'all') {
+      var devs = (card.getAttribute('data-developer') || '其它').split(/[,，]/).map(function (x) { return x.trim(); });
+      if (devs.indexOf(activeDev) === -1) return false;
+    }
     // 文件大小（按主 SWF + extra 的字节数）
     if (sizeRange !== 'all') {
       var bytes = parseInt(card.getAttribute('data-bytes') || '0', 10);
@@ -49,15 +58,15 @@
       if (sizeRange === 'medium' && (mb < 1 || mb > 10)) return false;
       if (sizeRange === 'large' && mb <= 10) return false;
     }
-    // 关键词：名称 / 拼音 / 首字母 / 英文名 / 类别
+    // 关键词：名称 / 拼音 / 首字母 / 英文名 / 类别 / 厂商
     if (!q) return true;
     var fields = [
       card.getAttribute('data-title'),
       card.getAttribute('data-pinyin'),
       card.getAttribute('data-initials'),
       card.getAttribute('data-alias'),
-      card.getAttribute('data-category')
-    ];
+      card.getAttribute('data-category'),
+    ].concat((card.getAttribute('data-developer') || '其它').split(/[,，]/));
     return fields.some(function (v) {
       return (v || '').toLowerCase().indexOf(q) !== -1;
     });
@@ -85,6 +94,21 @@
     if (!btn) return;
     activeCat = btn.getAttribute('data-cat') || 'all';
     Array.prototype.forEach.call(catBar.querySelectorAll('.games-cat'), function (b) {
+      b.classList.toggle('is-active', b === btn);
+    });
+    applyFilter();
+  });
+
+  if (devToggle && devList) devToggle.addEventListener('click', function () {
+    var expanded = devList.classList.toggle('is-expanded');
+    devToggle.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+    devToggle.firstChild.textContent = (expanded ? (page.getAttribute('data-i18n-collapse') || '收起') : (page.getAttribute('data-i18n-expand') || '更多')) + ' ';
+  });
+  if (devBar) devBar.addEventListener('click', function (e) {
+    var btn = e.target.closest('.games-dev');
+    if (!btn || btn === devToggle) return;
+    activeDev = btn.getAttribute('data-dev') || 'all';
+    Array.prototype.forEach.call(devBar.querySelectorAll('.games-dev'), function (b) {
       b.classList.toggle('is-active', b === btn);
     });
     applyFilter();
@@ -251,6 +275,7 @@
     stageBox.style.setProperty('--g-ratio', (w / h).toFixed(4));
     toolbar.hidden = true;
     catBar.hidden = true;
+    if (devBar) devBar.hidden = true;
     grid.hidden = true;
     empty.hidden = true;
     playerBox.hidden = false;
@@ -311,6 +336,7 @@
     playerBox.hidden = true;
     toolbar.hidden = false;
     catBar.hidden = false;
+    if (devBar) devBar.hidden = false;
     grid.hidden = false;
     activeCard = null;
     setStatus('');

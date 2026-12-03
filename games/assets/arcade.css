@@ -65,6 +65,42 @@
   color: #fff; font-weight: 600;
 }
 
+/* 厂商标签栏：默认只显示一行，"更多"固定在右上角；展开后像分类栏一样自动换行 */
+.games-devs {
+  position: relative;
+  margin: -8px 0 20px;
+  padding-right: 96px;   /* 给右上角"更多"按钮留位置 */
+}
+.games-devs-list {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  max-height: 32px; overflow: hidden;   /* 默认只一行，与分类按钮同高 */
+}
+.games-devs-list.is-expanded { max-height: none !important; }
+.games-dev {
+  height: 32px; padding: 0 14px;
+  border: 1px solid var(--g-line); border-radius: 999px;
+  background: #fff; color: var(--g-ink);
+  font: inherit; font-size: 13px; line-height: 30px;
+  cursor: pointer; transition: all .18s ease;
+  white-space: nowrap;
+}
+.games-dev:hover { border-color: var(--g-accent); color: var(--g-accent); }
+.games-dev.is-active {
+  background: var(--g-accent); border-color: var(--g-accent);
+  color: #fff; font-weight: 600;
+}
+.games-dev-count { opacity: .6; margin-left: 3px; font-size: 11px; }
+.games-devs-toggle {
+  position: absolute; right: 0; top: 0;
+  height: 32px; padding: 0 14px;
+  border: 1px dashed var(--g-accent); border-radius: 999px;
+  background: #fff; color: var(--g-accent);
+  font: inherit; font-size: 13px; line-height: 30px;
+  cursor: pointer; white-space: nowrap;
+}
+.games-devs-toggle i { margin-left: 4px; transition: transform .2s ease; }
+.games-devs-toggle[aria-expanded="true"] i { transform: rotate(180deg); }
+
 /* 卡片 */
 .games-grid {
   display: grid;
@@ -181,4 +217,7 @@
   .games-size-box { flex: 0 0 120px; padding: 0 8px; }
   .games-cats { gap: 6px; }
   .games-cat { height: 30px; line-height: 28px; padding: 0 11px; font-size: 12px; }
+  .games-devs { padding-right: 82px; }
+  .games-devs-list { gap: 6px; max-height: 30px; }
+  .games-dev, .games-devs-toggle { height: 30px; line-height: 28px; padding: 0 11px; font-size: 12px; }
 }
